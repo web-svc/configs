@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "apiBaseUrl": "http://localhost:5291/api/v1/md-platform/db_xd3t22y6/crud",
-  "title": "MyDash records",
+  "title": "db_xd3t22y6",
   "description": "CRUD UI for db_xd3t22y6: 7 tables including orgs, database connections, and configuration data.",
   "groups": [
     {
@@ -9,7 +9,7 @@
       "order": 0,
       "hidden": false,
       "name": "Configuration",
-      "description": "Manage config file generations and settings.",
+      "description": "Configuration and platform settings",
       "ui": {
         "icon": "settings",
         "color": "blue"
@@ -22,12 +22,51 @@
           "table": "config_generations",
           "label": "config_generations",
           "Identifier": "id",
-          "description": "Config generation history",
+          "description": "App config generations",
           "features": {},
+          "viewFields": [
+            {
+              "name": "id",
+              "label": "id"
+            },
+            {
+              "name": "database_connection_id",
+              "label": "database_connection_id"
+            },
+            {
+              "name": "status",
+              "label": "status"
+            },
+            {
+              "name": "error_message",
+              "label": "error_message"
+            },
+            {
+              "name": "published",
+              "label": "published"
+            },
+            {
+              "name": "publish_error",
+              "label": "publish_error"
+            },
+            {
+              "name": "config_file_url",
+              "label": "config_file_url"
+            },
+            {
+              "name": "started_at",
+              "label": "started_at"
+            },
+            {
+              "name": "finished_at",
+              "label": "finished_at"
+            }
+          ],
           "displayFields": [
             {
               "id": "id",
               "order": 0,
+              "visibility": "list",
               "hidden": false,
               "name": "id",
               "label": "Id",
@@ -43,12 +82,12 @@
               "defaultvalue": "",
               "validation": null,
               "constraints": null,
-              "relation": null,
-              "visibility": "list"
+              "relation": null
             },
             {
               "id": "database_connection_id",
               "order": 1,
+              "visibility": "list",
               "hidden": false,
               "name": "database_connection_id",
               "label": "Database Connection Id",
@@ -75,12 +114,12 @@
                 "searchable": true,
                 "filter": null,
                 "limit": 5
-              },
-              "visibility": "list"
+              }
             },
             {
               "id": "status",
               "order": 2,
+              "visibility": "list",
               "hidden": false,
               "name": "status",
               "label": "Status",
@@ -96,12 +135,12 @@
               "defaultvalue": "",
               "validation": null,
               "constraints": null,
-              "relation": null,
-              "visibility": "list"
+              "relation": null
             },
             {
               "id": "error_message",
               "order": 3,
+              "visibility": "list",
               "hidden": false,
               "name": "error_message",
               "label": "Error Message",
@@ -117,12 +156,12 @@
               "defaultvalue": "",
               "validation": null,
               "constraints": null,
-              "relation": null,
-              "visibility": "list"
+              "relation": null
             },
             {
               "id": "published",
               "order": 4,
+              "visibility": "list",
               "hidden": false,
               "name": "published",
               "label": "Published",
@@ -143,12 +182,12 @@
                 "pattern": null
               },
               "constraints": null,
-              "relation": null,
-              "visibility": "list"
+              "relation": null
             },
             {
               "id": "publish_error",
               "order": 5,
+              "visibility": "list",
               "hidden": false,
               "name": "publish_error",
               "label": "Publish Error",
@@ -164,12 +203,12 @@
               "defaultvalue": "",
               "validation": null,
               "constraints": null,
-              "relation": null,
-              "visibility": "list"
+              "relation": null
             },
             {
               "id": "config_file_url",
               "order": 6,
+              "visibility": "list",
               "hidden": false,
               "name": "config_file_url",
               "label": "Config File Url",
@@ -185,12 +224,12 @@
               "defaultvalue": "",
               "validation": null,
               "constraints": null,
-              "relation": null,
-              "visibility": "list"
+              "relation": null
             },
             {
               "id": "started_at",
               "order": 7,
+              "visibility": "list",
               "hidden": false,
               "name": "started_at",
               "label": "Started At",
@@ -206,12 +245,12 @@
               "defaultvalue": "",
               "validation": null,
               "constraints": null,
-              "relation": null,
-              "visibility": "list"
+              "relation": null
             },
             {
               "id": "finished_at",
               "order": 8,
+              "visibility": "list",
               "hidden": false,
               "name": "finished_at",
               "label": "Finished At",
@@ -227,14 +266,14 @@
               "defaultvalue": "",
               "validation": null,
               "constraints": null,
-              "relation": null,
-              "visibility": "list"
+              "relation": null
             }
           ],
           "createFields": [
             {
               "id": "database_connection_id",
               "order": 0,
+              "visibility": "list",
               "hidden": false,
               "name": "database_connection_id",
               "label": "Database Connection Id",
@@ -261,12 +300,12 @@
                 "searchable": true,
                 "filter": null,
                 "limit": 5
-              },
-              "visibility": "list"
+              }
             },
             {
               "id": "status",
               "order": 1,
+              "visibility": "list",
               "hidden": false,
               "name": "status",
               "label": "Status",
@@ -282,12 +321,12 @@
               "defaultvalue": "",
               "validation": null,
               "constraints": null,
-              "relation": null,
-              "visibility": "list"
+              "relation": null
             },
             {
               "id": "error_message",
               "order": 2,
+              "visibility": "list",
               "hidden": false,
               "name": "error_message",
               "label": "Error Message",
@@ -303,12 +342,12 @@
               "defaultvalue": "",
               "validation": null,
               "constraints": null,
-              "relation": null,
-              "visibility": "list"
+              "relation": null
             },
             {
               "id": "published",
               "order": 3,
+              "visibility": "list",
               "hidden": false,
               "name": "published",
               "label": "Published",
@@ -329,12 +368,12 @@
                 "pattern": null
               },
               "constraints": null,
-              "relation": null,
-              "visibility": "list"
+              "relation": null
             },
             {
               "id": "publish_error",
               "order": 4,
+              "visibility": "list",
               "hidden": false,
               "name": "publish_error",
               "label": "Publish Error",
@@ -350,12 +389,12 @@
               "defaultvalue": "",
               "validation": null,
               "constraints": null,
-              "relation": null,
-              "visibility": "list"
+              "relation": null
             },
             {
               "id": "config_file_url",
               "order": 5,
+              "visibility": "list",
               "hidden": false,
               "name": "config_file_url",
               "label": "Config File Url",
@@ -371,12 +410,12 @@
               "defaultvalue": "",
               "validation": null,
               "constraints": null,
-              "relation": null,
-              "visibility": "list"
+              "relation": null
             },
             {
               "id": "started_at",
               "order": 6,
+              "visibility": "list",
               "hidden": false,
               "name": "started_at",
               "label": "Started At",
@@ -392,12 +431,12 @@
               "defaultvalue": "",
               "validation": null,
               "constraints": null,
-              "relation": null,
-              "visibility": "list"
+              "relation": null
             },
             {
               "id": "finished_at",
               "order": 7,
+              "visibility": "list",
               "hidden": false,
               "name": "finished_at",
               "label": "Finished At",
@@ -413,14 +452,14 @@
               "defaultvalue": "",
               "validation": null,
               "constraints": null,
-              "relation": null,
-              "visibility": "list"
+              "relation": null
             }
           ],
           "editFields": [
             {
               "id": "database_connection_id",
               "order": 0,
+              "visibility": "list",
               "hidden": false,
               "name": "database_connection_id",
               "label": "Database Connection Id",
@@ -447,12 +486,12 @@
                 "searchable": true,
                 "filter": null,
                 "limit": 5
-              },
-              "visibility": "list"
+              }
             },
             {
               "id": "status",
               "order": 1,
+              "visibility": "list",
               "hidden": false,
               "name": "status",
               "label": "Status",
@@ -468,12 +507,12 @@
               "defaultvalue": "",
               "validation": null,
               "constraints": null,
-              "relation": null,
-              "visibility": "list"
+              "relation": null
             },
             {
               "id": "error_message",
               "order": 2,
+              "visibility": "list",
               "hidden": false,
               "name": "error_message",
               "label": "Error Message",
@@ -489,12 +528,12 @@
               "defaultvalue": "",
               "validation": null,
               "constraints": null,
-              "relation": null,
-              "visibility": "list"
+              "relation": null
             },
             {
               "id": "published",
               "order": 3,
+              "visibility": "list",
               "hidden": false,
               "name": "published",
               "label": "Published",
@@ -515,12 +554,12 @@
                 "pattern": null
               },
               "constraints": null,
-              "relation": null,
-              "visibility": "list"
+              "relation": null
             },
             {
               "id": "publish_error",
               "order": 4,
+              "visibility": "list",
               "hidden": false,
               "name": "publish_error",
               "label": "Publish Error",
@@ -536,12 +575,12 @@
               "defaultvalue": "",
               "validation": null,
               "constraints": null,
-              "relation": null,
-              "visibility": "list"
+              "relation": null
             },
             {
               "id": "config_file_url",
               "order": 5,
+              "visibility": "list",
               "hidden": false,
               "name": "config_file_url",
               "label": "Config File Url",
@@ -557,12 +596,12 @@
               "defaultvalue": "",
               "validation": null,
               "constraints": null,
-              "relation": null,
-              "visibility": "list"
+              "relation": null
             },
             {
               "id": "started_at",
               "order": 6,
+              "visibility": "list",
               "hidden": false,
               "name": "started_at",
               "label": "Started At",
@@ -578,12 +617,12 @@
               "defaultvalue": "",
               "validation": null,
               "constraints": null,
-              "relation": null,
-              "visibility": "list"
+              "relation": null
             },
             {
               "id": "finished_at",
               "order": 7,
+              "visibility": "list",
               "hidden": false,
               "name": "finished_at",
               "label": "Finished At",
@@ -599,10 +638,10 @@
               "defaultvalue": "",
               "validation": null,
               "constraints": null,
-              "relation": null,
-              "visibility": "list"
+              "relation": null
             }
           ],
+          "pagination": true,
           "ui": {
             "icon": "file-text",
             "color": "blue"
@@ -635,7 +674,8 @@
               "started_at",
               "finished_at"
             ]
-          }
+          },
+          "isSearchRealtime": false
         },
         {
           "id": "platform_settings",
@@ -644,12 +684,43 @@
           "table": "platform_settings",
           "label": "platform_settings",
           "Identifier": "id",
-          "description": "Platform settings",
+          "description": "Platform-wide settings",
           "features": {},
+          "viewFields": [
+            {
+              "name": "id",
+              "label": "id"
+            },
+            {
+              "name": "loginlink_platform_client_id",
+              "label": "loginlink_platform_client_id"
+            },
+            {
+              "name": "loginlink_platform_secret_b64",
+              "label": "loginlink_platform_secret_b64"
+            },
+            {
+              "name": "app_base_url",
+              "label": "app_base_url"
+            },
+            {
+              "name": "first_org_slug",
+              "label": "first_org_slug"
+            },
+            {
+              "name": "setup_completed_at",
+              "label": "setup_completed_at"
+            },
+            {
+              "name": "updated_at",
+              "label": "updated_at"
+            }
+          ],
           "displayFields": [
             {
               "id": "id",
               "order": 0,
+              "visibility": "list",
               "hidden": false,
               "name": "id",
               "label": "Id",
@@ -665,12 +736,12 @@
               "defaultvalue": "",
               "validation": null,
               "constraints": null,
-              "relation": null,
-              "visibility": "list"
+              "relation": null
             },
             {
               "id": "loginlink_platform_client_id",
               "order": 1,
+              "visibility": "list",
               "hidden": false,
               "name": "loginlink_platform_client_id",
               "label": "Loginlink Platform Client Id",
@@ -686,12 +757,12 @@
               "defaultvalue": "",
               "validation": null,
               "constraints": null,
-              "relation": null,
-              "visibility": "list"
+              "relation": null
             },
             {
               "id": "loginlink_platform_secret_b64",
               "order": 2,
+              "visibility": "list",
               "hidden": false,
               "name": "loginlink_platform_secret_b64",
               "label": "Loginlink Platform Secret B64",
@@ -707,12 +778,12 @@
               "defaultvalue": "",
               "validation": null,
               "constraints": null,
-              "relation": null,
-              "visibility": "list"
+              "relation": null
             },
             {
               "id": "app_base_url",
               "order": 3,
+              "visibility": "list",
               "hidden": false,
               "name": "app_base_url",
               "label": "App Base Url",
@@ -728,12 +799,12 @@
               "defaultvalue": "",
               "validation": null,
               "constraints": null,
-              "relation": null,
-              "visibility": "list"
+              "relation": null
             },
             {
               "id": "first_org_slug",
               "order": 4,
+              "visibility": "list",
               "hidden": false,
               "name": "first_org_slug",
               "label": "First Org Slug",
@@ -749,12 +820,12 @@
               "defaultvalue": "",
               "validation": null,
               "constraints": null,
-              "relation": null,
-              "visibility": "list"
+              "relation": null
             },
             {
               "id": "setup_completed_at",
               "order": 5,
+              "visibility": "list",
               "hidden": false,
               "name": "setup_completed_at",
               "label": "Setup Completed At",
@@ -770,14 +841,14 @@
               "defaultvalue": "",
               "validation": null,
               "constraints": null,
-              "relation": null,
-              "visibility": "list"
+              "relation": null
             }
           ],
           "createFields": [
             {
               "id": "loginlink_platform_client_id",
               "order": 0,
+              "visibility": "list",
               "hidden": false,
               "name": "loginlink_platform_client_id",
               "label": "Loginlink Platform Client Id",
@@ -793,12 +864,12 @@
               "defaultvalue": "",
               "validation": null,
               "constraints": null,
-              "relation": null,
-              "visibility": "list"
+              "relation": null
             },
             {
               "id": "loginlink_platform_secret_b64",
               "order": 1,
+              "visibility": "list",
               "hidden": false,
               "name": "loginlink_platform_secret_b64",
               "label": "Loginlink Platform Secret B64",
@@ -814,12 +885,12 @@
               "defaultvalue": "",
               "validation": null,
               "constraints": null,
-              "relation": null,
-              "visibility": "list"
+              "relation": null
             },
             {
               "id": "app_base_url",
               "order": 2,
+              "visibility": "list",
               "hidden": false,
               "name": "app_base_url",
               "label": "App Base Url",
@@ -835,12 +906,12 @@
               "defaultvalue": "",
               "validation": null,
               "constraints": null,
-              "relation": null,
-              "visibility": "list"
+              "relation": null
             },
             {
               "id": "first_org_slug",
               "order": 3,
+              "visibility": "list",
               "hidden": false,
               "name": "first_org_slug",
               "label": "First Org Slug",
@@ -856,12 +927,12 @@
               "defaultvalue": "",
               "validation": null,
               "constraints": null,
-              "relation": null,
-              "visibility": "list"
+              "relation": null
             },
             {
               "id": "setup_completed_at",
               "order": 4,
+              "visibility": "list",
               "hidden": false,
               "name": "setup_completed_at",
               "label": "Setup Completed At",
@@ -877,14 +948,14 @@
               "defaultvalue": "",
               "validation": null,
               "constraints": null,
-              "relation": null,
-              "visibility": "list"
+              "relation": null
             }
           ],
           "editFields": [
             {
               "id": "loginlink_platform_client_id",
               "order": 0,
+              "visibility": "list",
               "hidden": false,
               "name": "loginlink_platform_client_id",
               "label": "Loginlink Platform Client Id",
@@ -900,12 +971,12 @@
               "defaultvalue": "",
               "validation": null,
               "constraints": null,
-              "relation": null,
-              "visibility": "list"
+              "relation": null
             },
             {
               "id": "loginlink_platform_secret_b64",
               "order": 1,
+              "visibility": "list",
               "hidden": false,
               "name": "loginlink_platform_secret_b64",
               "label": "Loginlink Platform Secret B64",
@@ -921,12 +992,12 @@
               "defaultvalue": "",
               "validation": null,
               "constraints": null,
-              "relation": null,
-              "visibility": "list"
+              "relation": null
             },
             {
               "id": "app_base_url",
               "order": 2,
+              "visibility": "list",
               "hidden": false,
               "name": "app_base_url",
               "label": "App Base Url",
@@ -942,12 +1013,12 @@
               "defaultvalue": "",
               "validation": null,
               "constraints": null,
-              "relation": null,
-              "visibility": "list"
+              "relation": null
             },
             {
               "id": "first_org_slug",
               "order": 3,
+              "visibility": "list",
               "hidden": false,
               "name": "first_org_slug",
               "label": "First Org Slug",
@@ -963,12 +1034,12 @@
               "defaultvalue": "",
               "validation": null,
               "constraints": null,
-              "relation": null,
-              "visibility": "list"
+              "relation": null
             },
             {
               "id": "setup_completed_at",
               "order": 4,
+              "visibility": "list",
               "hidden": false,
               "name": "setup_completed_at",
               "label": "Setup Completed At",
@@ -984,10 +1055,10 @@
               "defaultvalue": "",
               "validation": null,
               "constraints": null,
-              "relation": null,
-              "visibility": "list"
+              "relation": null
             }
           ],
+          "pagination": true,
           "ui": {
             "icon": "settings",
             "color": "green"
@@ -1016,10 +1087,10 @@
               "setup_completed_at",
               "updated_at"
             ]
-          }
+          },
+          "isSearchRealtime": false
         }
-      ],
-      "label": "Setup"
+      ]
     },
     {
       "id": "databases",
@@ -1034,17 +1105,48 @@
       "entities": [
         {
           "id": "database_apps",
-          "order": 1,
+          "order": 0,
           "hidden": false,
           "table": "database_apps",
           "label": "database_apps",
           "Identifier": "id",
-          "description": "Linked database applications",
+          "description": "Database application bindings",
           "features": {},
+          "viewFields": [
+            {
+              "name": "id",
+              "label": "id"
+            },
+            {
+              "name": "database_connection_id",
+              "label": "database_connection_id"
+            },
+            {
+              "name": "loginlink_app_id",
+              "label": "loginlink_app_id"
+            },
+            {
+              "name": "loginlink_client_id",
+              "label": "loginlink_client_id"
+            },
+            {
+              "name": "loginlink_client_secret_b64",
+              "label": "loginlink_client_secret_b64"
+            },
+            {
+              "name": "bound_at",
+              "label": "bound_at"
+            },
+            {
+              "name": "created_at",
+              "label": "created_at"
+            }
+          ],
           "displayFields": [
             {
               "id": "id",
               "order": 0,
+              "visibility": "list",
               "hidden": false,
               "name": "id",
               "label": "Id",
@@ -1060,12 +1162,12 @@
               "defaultvalue": "",
               "validation": null,
               "constraints": null,
-              "relation": null,
-              "visibility": "list"
+              "relation": null
             },
             {
               "id": "database_connection_id",
               "order": 1,
+              "visibility": "list",
               "hidden": false,
               "name": "database_connection_id",
               "label": "Database Connection Id",
@@ -1092,12 +1194,12 @@
                 "searchable": true,
                 "filter": null,
                 "limit": 5
-              },
-              "visibility": "list"
+              }
             },
             {
               "id": "loginlink_app_id",
               "order": 2,
+              "visibility": "list",
               "hidden": false,
               "name": "loginlink_app_id",
               "label": "Loginlink App Id",
@@ -1113,12 +1215,12 @@
               "defaultvalue": "",
               "validation": null,
               "constraints": null,
-              "relation": null,
-              "visibility": "list"
+              "relation": null
             },
             {
               "id": "loginlink_client_id",
               "order": 3,
+              "visibility": "list",
               "hidden": false,
               "name": "loginlink_client_id",
               "label": "Loginlink Client Id",
@@ -1134,12 +1236,12 @@
               "defaultvalue": "",
               "validation": null,
               "constraints": null,
-              "relation": null,
-              "visibility": "list"
+              "relation": null
             },
             {
               "id": "loginlink_client_secret_b64",
               "order": 4,
+              "visibility": "list",
               "hidden": false,
               "name": "loginlink_client_secret_b64",
               "label": "Loginlink Client Secret B64",
@@ -1155,12 +1257,12 @@
               "defaultvalue": "",
               "validation": null,
               "constraints": null,
-              "relation": null,
-              "visibility": "list"
+              "relation": null
             },
             {
               "id": "bound_at",
               "order": 5,
+              "visibility": "list",
               "hidden": false,
               "name": "bound_at",
               "label": "Bound At",
@@ -1176,12 +1278,12 @@
               "defaultvalue": "",
               "validation": null,
               "constraints": null,
-              "relation": null,
-              "visibility": "list"
+              "relation": null
             },
             {
               "id": "created_at",
               "order": 6,
+              "visibility": "list",
               "hidden": false,
               "name": "created_at",
               "label": "Created At",
@@ -1197,14 +1299,14 @@
               "defaultvalue": "",
               "validation": null,
               "constraints": null,
-              "relation": null,
-              "visibility": "list"
+              "relation": null
             }
           ],
           "createFields": [
             {
               "id": "database_connection_id",
               "order": 0,
+              "visibility": "list",
               "hidden": false,
               "name": "database_connection_id",
               "label": "Database Connection Id",
@@ -1231,12 +1333,12 @@
                 "searchable": true,
                 "filter": null,
                 "limit": 5
-              },
-              "visibility": "list"
+              }
             },
             {
               "id": "loginlink_app_id",
               "order": 1,
+              "visibility": "list",
               "hidden": false,
               "name": "loginlink_app_id",
               "label": "Loginlink App Id",
@@ -1252,12 +1354,12 @@
               "defaultvalue": "",
               "validation": null,
               "constraints": null,
-              "relation": null,
-              "visibility": "list"
+              "relation": null
             },
             {
               "id": "loginlink_client_id",
               "order": 2,
+              "visibility": "list",
               "hidden": false,
               "name": "loginlink_client_id",
               "label": "Loginlink Client Id",
@@ -1273,12 +1375,12 @@
               "defaultvalue": "",
               "validation": null,
               "constraints": null,
-              "relation": null,
-              "visibility": "list"
+              "relation": null
             },
             {
               "id": "loginlink_client_secret_b64",
               "order": 3,
+              "visibility": "list",
               "hidden": false,
               "name": "loginlink_client_secret_b64",
               "label": "Loginlink Client Secret B64",
@@ -1294,12 +1396,12 @@
               "defaultvalue": "",
               "validation": null,
               "constraints": null,
-              "relation": null,
-              "visibility": "list"
+              "relation": null
             },
             {
               "id": "bound_at",
               "order": 4,
+              "visibility": "list",
               "hidden": false,
               "name": "bound_at",
               "label": "Bound At",
@@ -1315,12 +1417,12 @@
               "defaultvalue": "",
               "validation": null,
               "constraints": null,
-              "relation": null,
-              "visibility": "list"
+              "relation": null
             },
             {
               "id": "created_at",
               "order": 5,
+              "visibility": "list",
               "hidden": false,
               "name": "created_at",
               "label": "Created At",
@@ -1336,14 +1438,14 @@
               "defaultvalue": "",
               "validation": null,
               "constraints": null,
-              "relation": null,
-              "visibility": "list"
+              "relation": null
             }
           ],
           "editFields": [
             {
               "id": "database_connection_id",
               "order": 0,
+              "visibility": "list",
               "hidden": false,
               "name": "database_connection_id",
               "label": "Database Connection Id",
@@ -1370,12 +1472,12 @@
                 "searchable": true,
                 "filter": null,
                 "limit": 5
-              },
-              "visibility": "list"
+              }
             },
             {
               "id": "loginlink_app_id",
               "order": 1,
+              "visibility": "list",
               "hidden": false,
               "name": "loginlink_app_id",
               "label": "Loginlink App Id",
@@ -1391,12 +1493,12 @@
               "defaultvalue": "",
               "validation": null,
               "constraints": null,
-              "relation": null,
-              "visibility": "list"
+              "relation": null
             },
             {
               "id": "loginlink_client_id",
               "order": 2,
+              "visibility": "list",
               "hidden": false,
               "name": "loginlink_client_id",
               "label": "Loginlink Client Id",
@@ -1412,12 +1514,12 @@
               "defaultvalue": "",
               "validation": null,
               "constraints": null,
-              "relation": null,
-              "visibility": "list"
+              "relation": null
             },
             {
               "id": "loginlink_client_secret_b64",
               "order": 3,
+              "visibility": "list",
               "hidden": false,
               "name": "loginlink_client_secret_b64",
               "label": "Loginlink Client Secret B64",
@@ -1433,12 +1535,12 @@
               "defaultvalue": "",
               "validation": null,
               "constraints": null,
-              "relation": null,
-              "visibility": "list"
+              "relation": null
             },
             {
               "id": "bound_at",
               "order": 4,
+              "visibility": "list",
               "hidden": false,
               "name": "bound_at",
               "label": "Bound At",
@@ -1454,12 +1556,12 @@
               "defaultvalue": "",
               "validation": null,
               "constraints": null,
-              "relation": null,
-              "visibility": "list"
+              "relation": null
             },
             {
               "id": "created_at",
               "order": 5,
+              "visibility": "list",
               "hidden": false,
               "name": "created_at",
               "label": "Created At",
@@ -1475,10 +1577,10 @@
               "defaultvalue": "",
               "validation": null,
               "constraints": null,
-              "relation": null,
-              "visibility": "list"
+              "relation": null
             }
           ],
+          "pagination": true,
           "ui": {
             "icon": "box",
             "color": "blue"
@@ -1507,21 +1609,65 @@
               "bound_at",
               "created_at"
             ]
-          }
+          },
+          "isSearchRealtime": false
         },
         {
           "id": "database_connections",
-          "order": 0,
+          "order": 1,
           "hidden": false,
           "table": "database_connections",
           "label": "database_connections",
           "Identifier": "id",
-          "description": "Database connection definitions",
+          "description": "Database connections",
           "features": {},
+          "viewFields": [
+            {
+              "name": "id",
+              "label": "id"
+            },
+            {
+              "name": "org_id",
+              "label": "org_id"
+            },
+            {
+              "name": "slug",
+              "label": "slug"
+            },
+            {
+              "name": "display_name",
+              "label": "display_name"
+            },
+            {
+              "name": "crudapi_db_key",
+              "label": "crudapi_db_key"
+            },
+            {
+              "name": "crudapi_database_id",
+              "label": "crudapi_database_id"
+            },
+            {
+              "name": "status",
+              "label": "status"
+            },
+            {
+              "name": "last_generated_at",
+              "label": "last_generated_at"
+            },
+            {
+              "name": "created_by_user_id",
+              "label": "created_by_user_id"
+            },
+            {
+              "name": "created_at",
+              "label": "created_at"
+            }
+          ],
           "displayFields": [
             {
               "id": "id",
               "order": 0,
+              "visibility": "list",
               "hidden": false,
               "name": "id",
               "label": "Id",
@@ -1537,12 +1683,12 @@
               "defaultvalue": "",
               "validation": null,
               "constraints": null,
-              "relation": null,
-              "visibility": "list"
+              "relation": null
             },
             {
               "id": "org_id",
               "order": 1,
+              "visibility": "list",
               "hidden": false,
               "name": "org_id",
               "label": "Org Id",
@@ -1569,12 +1715,12 @@
                 "searchable": true,
                 "filter": null,
                 "limit": 5
-              },
-              "visibility": "list"
+              }
             },
             {
               "id": "slug",
               "order": 2,
+              "visibility": "list",
               "hidden": false,
               "name": "slug",
               "label": "Slug",
@@ -1590,12 +1736,12 @@
               "defaultvalue": "",
               "validation": null,
               "constraints": null,
-              "relation": null,
-              "visibility": "list"
+              "relation": null
             },
             {
               "id": "display_name",
               "order": 3,
+              "visibility": "list",
               "hidden": false,
               "name": "display_name",
               "label": "Display Name",
@@ -1611,12 +1757,12 @@
               "defaultvalue": "",
               "validation": null,
               "constraints": null,
-              "relation": null,
-              "visibility": "list"
+              "relation": null
             },
             {
               "id": "crudapi_db_key",
               "order": 4,
+              "visibility": "list",
               "hidden": false,
               "name": "crudapi_db_key",
               "label": "Crudapi Db Key",
@@ -1632,12 +1778,12 @@
               "defaultvalue": "",
               "validation": null,
               "constraints": null,
-              "relation": null,
-              "visibility": "list"
+              "relation": null
             },
             {
               "id": "crudapi_database_id",
               "order": 5,
+              "visibility": "list",
               "hidden": false,
               "name": "crudapi_database_id",
               "label": "Crudapi Database Id",
@@ -1658,12 +1804,12 @@
                 "pattern": null
               },
               "constraints": null,
-              "relation": null,
-              "visibility": "list"
+              "relation": null
             },
             {
               "id": "status",
               "order": 6,
+              "visibility": "list",
               "hidden": false,
               "name": "status",
               "label": "Status",
@@ -1679,12 +1825,12 @@
               "defaultvalue": "",
               "validation": null,
               "constraints": null,
-              "relation": null,
-              "visibility": "list"
+              "relation": null
             },
             {
               "id": "last_generated_at",
               "order": 7,
+              "visibility": "list",
               "hidden": false,
               "name": "last_generated_at",
               "label": "Last Generated At",
@@ -1700,12 +1846,12 @@
               "defaultvalue": "",
               "validation": null,
               "constraints": null,
-              "relation": null,
-              "visibility": "list"
+              "relation": null
             },
             {
               "id": "created_by_user_id",
               "order": 8,
+              "visibility": "list",
               "hidden": false,
               "name": "created_by_user_id",
               "label": "Created By User Id",
@@ -1721,12 +1867,12 @@
               "defaultvalue": "",
               "validation": null,
               "constraints": null,
-              "relation": null,
-              "visibility": "list"
+              "relation": null
             },
             {
               "id": "created_at",
               "order": 9,
+              "visibility": "list",
               "hidden": false,
               "name": "created_at",
               "label": "Created At",
@@ -1742,14 +1888,14 @@
               "defaultvalue": "",
               "validation": null,
               "constraints": null,
-              "relation": null,
-              "visibility": "list"
+              "relation": null
             }
           ],
           "createFields": [
             {
               "id": "org_id",
               "order": 0,
+              "visibility": "list",
               "hidden": false,
               "name": "org_id",
               "label": "Org Id",
@@ -1776,12 +1922,12 @@
                 "searchable": true,
                 "filter": null,
                 "limit": 5
-              },
-              "visibility": "list"
+              }
             },
             {
               "id": "slug",
               "order": 1,
+              "visibility": "list",
               "hidden": false,
               "name": "slug",
               "label": "Slug",
@@ -1797,12 +1943,12 @@
               "defaultvalue": "",
               "validation": null,
               "constraints": null,
-              "relation": null,
-              "visibility": "list"
+              "relation": null
             },
             {
               "id": "display_name",
               "order": 2,
+              "visibility": "list",
               "hidden": false,
               "name": "display_name",
               "label": "Display Name",
@@ -1818,12 +1964,12 @@
               "defaultvalue": "",
               "validation": null,
               "constraints": null,
-              "relation": null,
-              "visibility": "list"
+              "relation": null
             },
             {
               "id": "crudapi_db_key",
               "order": 3,
+              "visibility": "list",
               "hidden": false,
               "name": "crudapi_db_key",
               "label": "Crudapi Db Key",
@@ -1839,12 +1985,12 @@
               "defaultvalue": "",
               "validation": null,
               "constraints": null,
-              "relation": null,
-              "visibility": "list"
+              "relation": null
             },
             {
               "id": "crudapi_database_id",
               "order": 4,
+              "visibility": "list",
               "hidden": false,
               "name": "crudapi_database_id",
               "label": "Crudapi Database Id",
@@ -1865,12 +2011,12 @@
                 "pattern": null
               },
               "constraints": null,
-              "relation": null,
-              "visibility": "list"
+              "relation": null
             },
             {
               "id": "status",
               "order": 5,
+              "visibility": "list",
               "hidden": false,
               "name": "status",
               "label": "Status",
@@ -1886,12 +2032,12 @@
               "defaultvalue": "",
               "validation": null,
               "constraints": null,
-              "relation": null,
-              "visibility": "list"
+              "relation": null
             },
             {
               "id": "last_generated_at",
               "order": 6,
+              "visibility": "list",
               "hidden": false,
               "name": "last_generated_at",
               "label": "Last Generated At",
@@ -1907,12 +2053,12 @@
               "defaultvalue": "",
               "validation": null,
               "constraints": null,
-              "relation": null,
-              "visibility": "list"
+              "relation": null
             },
             {
               "id": "created_by_user_id",
               "order": 7,
+              "visibility": "list",
               "hidden": false,
               "name": "created_by_user_id",
               "label": "Created By User Id",
@@ -1928,12 +2074,12 @@
               "defaultvalue": "",
               "validation": null,
               "constraints": null,
-              "relation": null,
-              "visibility": "list"
+              "relation": null
             },
             {
               "id": "created_at",
               "order": 8,
+              "visibility": "list",
               "hidden": false,
               "name": "created_at",
               "label": "Created At",
@@ -1949,14 +2095,14 @@
               "defaultvalue": "",
               "validation": null,
               "constraints": null,
-              "relation": null,
-              "visibility": "list"
+              "relation": null
             }
           ],
           "editFields": [
             {
               "id": "org_id",
               "order": 0,
+              "visibility": "list",
               "hidden": false,
               "name": "org_id",
               "label": "Org Id",
@@ -1983,12 +2129,12 @@
                 "searchable": true,
                 "filter": null,
                 "limit": 5
-              },
-              "visibility": "list"
+              }
             },
             {
               "id": "slug",
               "order": 1,
+              "visibility": "list",
               "hidden": false,
               "name": "slug",
               "label": "Slug",
@@ -2004,12 +2150,12 @@
               "defaultvalue": "",
               "validation": null,
               "constraints": null,
-              "relation": null,
-              "visibility": "list"
+              "relation": null
             },
             {
               "id": "display_name",
               "order": 2,
+              "visibility": "list",
               "hidden": false,
               "name": "display_name",
               "label": "Display Name",
@@ -2025,12 +2171,12 @@
               "defaultvalue": "",
               "validation": null,
               "constraints": null,
-              "relation": null,
-              "visibility": "list"
+              "relation": null
             },
             {
               "id": "crudapi_db_key",
               "order": 3,
+              "visibility": "list",
               "hidden": false,
               "name": "crudapi_db_key",
               "label": "Crudapi Db Key",
@@ -2046,12 +2192,12 @@
               "defaultvalue": "",
               "validation": null,
               "constraints": null,
-              "relation": null,
-              "visibility": "list"
+              "relation": null
             },
             {
               "id": "crudapi_database_id",
               "order": 4,
+              "visibility": "list",
               "hidden": false,
               "name": "crudapi_database_id",
               "label": "Crudapi Database Id",
@@ -2072,12 +2218,12 @@
                 "pattern": null
               },
               "constraints": null,
-              "relation": null,
-              "visibility": "list"
+              "relation": null
             },
             {
               "id": "status",
               "order": 5,
+              "visibility": "list",
               "hidden": false,
               "name": "status",
               "label": "Status",
@@ -2093,12 +2239,12 @@
               "defaultvalue": "",
               "validation": null,
               "constraints": null,
-              "relation": null,
-              "visibility": "list"
+              "relation": null
             },
             {
               "id": "last_generated_at",
               "order": 6,
+              "visibility": "list",
               "hidden": false,
               "name": "last_generated_at",
               "label": "Last Generated At",
@@ -2114,12 +2260,12 @@
               "defaultvalue": "",
               "validation": null,
               "constraints": null,
-              "relation": null,
-              "visibility": "list"
+              "relation": null
             },
             {
               "id": "created_by_user_id",
               "order": 7,
+              "visibility": "list",
               "hidden": false,
               "name": "created_by_user_id",
               "label": "Created By User Id",
@@ -2135,12 +2281,12 @@
               "defaultvalue": "",
               "validation": null,
               "constraints": null,
-              "relation": null,
-              "visibility": "list"
+              "relation": null
             },
             {
               "id": "created_at",
               "order": 8,
+              "visibility": "list",
               "hidden": false,
               "name": "created_at",
               "label": "Created At",
@@ -2156,10 +2302,10 @@
               "defaultvalue": "",
               "validation": null,
               "constraints": null,
-              "relation": null,
-              "visibility": "list"
+              "relation": null
             }
           ],
+          "pagination": true,
           "ui": {
             "icon": "database",
             "color": "green"
@@ -2194,7 +2340,8 @@
               "created_by_user_id",
               "created_at"
             ]
-          }
+          },
+          "isSearchRealtime": true
         }
       ]
     },
@@ -2203,7 +2350,7 @@
       "order": 2,
       "hidden": false,
       "name": "Organizations",
-      "description": "Handle organizations and user preferences.",
+      "description": "Organization and user preferences",
       "ui": {
         "icon": "building",
         "color": "amber"
@@ -2214,14 +2361,93 @@
           "order": 0,
           "hidden": false,
           "table": "orgs",
-          "label": "Organisations",
+          "label": "orgs",
           "Identifier": "id",
           "description": "Organizations",
           "features": {},
+          "viewFields": [
+            {
+              "name": "id",
+              "label": "id"
+            },
+            {
+              "name": "slug",
+              "label": "slug"
+            },
+            {
+              "name": "name",
+              "label": "name"
+            },
+            {
+              "name": "loginlink_tenant_id",
+              "label": "loginlink_tenant_id"
+            },
+            {
+              "name": "loginlink_slug",
+              "label": "loginlink_slug"
+            },
+            {
+              "name": "loginlink_source",
+              "label": "loginlink_source"
+            },
+            {
+              "name": "loginlink_app_id",
+              "label": "loginlink_app_id"
+            },
+            {
+              "name": "loginlink_client_id",
+              "label": "loginlink_client_id"
+            },
+            {
+              "name": "loginlink_client_secret_b64",
+              "label": "loginlink_client_secret_b64"
+            },
+            {
+              "name": "loginlink_mgmt_client_id",
+              "label": "loginlink_mgmt_client_id"
+            },
+            {
+              "name": "loginlink_mgmt_secret_b64",
+              "label": "loginlink_mgmt_secret_b64"
+            },
+            {
+              "name": "loginlink_founder_user_id",
+              "label": "loginlink_founder_user_id"
+            },
+            {
+              "name": "crudapi_tenant_id",
+              "label": "crudapi_tenant_id"
+            },
+            {
+              "name": "crudapi_tenant_slug",
+              "label": "crudapi_tenant_slug"
+            },
+            {
+              "name": "crudapi_source",
+              "label": "crudapi_source"
+            },
+            {
+              "name": "crudadmin_workspace_key_b64",
+              "label": "crudadmin_workspace_key_b64"
+            },
+            {
+              "name": "onboarding_state",
+              "label": "onboarding_state"
+            },
+            {
+              "name": "onboarding_error",
+              "label": "onboarding_error"
+            },
+            {
+              "name": "created_at",
+              "label": "created_at"
+            }
+          ],
           "displayFields": [
             {
               "id": "id",
               "order": 0,
+              "visibility": "list",
               "hidden": false,
               "name": "id",
               "label": "Id",
@@ -2237,12 +2463,12 @@
               "defaultvalue": "",
               "validation": null,
               "constraints": null,
-              "relation": null,
-              "visibility": "list"
+              "relation": null
             },
             {
               "id": "slug",
               "order": 1,
+              "visibility": "list",
               "hidden": false,
               "name": "slug",
               "label": "Slug",
@@ -2258,12 +2484,12 @@
               "defaultvalue": "",
               "validation": null,
               "constraints": null,
-              "relation": null,
-              "visibility": "list"
+              "relation": null
             },
             {
               "id": "name",
               "order": 2,
+              "visibility": "list",
               "hidden": false,
               "name": "name",
               "label": "Name",
@@ -2279,12 +2505,12 @@
               "defaultvalue": "",
               "validation": null,
               "constraints": null,
-              "relation": null,
-              "visibility": "list"
+              "relation": null
             },
             {
               "id": "loginlink_tenant_id",
               "order": 3,
+              "visibility": "list",
               "hidden": false,
               "name": "loginlink_tenant_id",
               "label": "Loginlink Tenant Id",
@@ -2300,12 +2526,12 @@
               "defaultvalue": "",
               "validation": null,
               "constraints": null,
-              "relation": null,
-              "visibility": "list"
+              "relation": null
             },
             {
               "id": "loginlink_slug",
               "order": 4,
+              "visibility": "list",
               "hidden": false,
               "name": "loginlink_slug",
               "label": "Loginlink Slug",
@@ -2321,15 +2547,15 @@
               "defaultvalue": "",
               "validation": null,
               "constraints": null,
-              "relation": null,
-              "visibility": "list"
+              "relation": null
             },
             {
               "id": "loginlink_source",
               "order": 5,
+              "visibility": "list",
               "hidden": false,
               "name": "loginlink_source",
-              "label": "Source",
+              "label": "Loginlink Source",
               "placeholder": "",
               "help": null,
               "type": "url",
@@ -2342,12 +2568,12 @@
               "defaultvalue": "",
               "validation": null,
               "constraints": null,
-              "relation": null,
-              "visibility": "list"
+              "relation": null
             },
             {
               "id": "loginlink_app_id",
               "order": 6,
+              "visibility": "list",
               "hidden": false,
               "name": "loginlink_app_id",
               "label": "Loginlink App Id",
@@ -2363,12 +2589,12 @@
               "defaultvalue": "",
               "validation": null,
               "constraints": null,
-              "relation": null,
-              "visibility": "list"
+              "relation": null
             },
             {
               "id": "loginlink_client_id",
               "order": 7,
+              "visibility": "list",
               "hidden": false,
               "name": "loginlink_client_id",
               "label": "Loginlink Client Id",
@@ -2384,12 +2610,12 @@
               "defaultvalue": "",
               "validation": null,
               "constraints": null,
-              "relation": null,
-              "visibility": "list"
+              "relation": null
             },
             {
               "id": "loginlink_client_secret_b64",
               "order": 8,
+              "visibility": "list",
               "hidden": false,
               "name": "loginlink_client_secret_b64",
               "label": "Loginlink Client Secret B64",
@@ -2405,12 +2631,12 @@
               "defaultvalue": "",
               "validation": null,
               "constraints": null,
-              "relation": null,
-              "visibility": "list"
+              "relation": null
             },
             {
               "id": "loginlink_mgmt_client_id",
               "order": 9,
+              "visibility": "list",
               "hidden": false,
               "name": "loginlink_mgmt_client_id",
               "label": "Loginlink Mgmt Client Id",
@@ -2426,12 +2652,12 @@
               "defaultvalue": "",
               "validation": null,
               "constraints": null,
-              "relation": null,
-              "visibility": "list"
+              "relation": null
             },
             {
               "id": "loginlink_mgmt_secret_b64",
               "order": 10,
+              "visibility": "list",
               "hidden": false,
               "name": "loginlink_mgmt_secret_b64",
               "label": "Loginlink Mgmt Secret B64",
@@ -2447,12 +2673,12 @@
               "defaultvalue": "",
               "validation": null,
               "constraints": null,
-              "relation": null,
-              "visibility": "list"
+              "relation": null
             },
             {
               "id": "loginlink_founder_user_id",
               "order": 11,
+              "visibility": "list",
               "hidden": false,
               "name": "loginlink_founder_user_id",
               "label": "Loginlink Founder User Id",
@@ -2468,12 +2694,12 @@
               "defaultvalue": "",
               "validation": null,
               "constraints": null,
-              "relation": null,
-              "visibility": "list"
+              "relation": null
             },
             {
               "id": "crudapi_tenant_id",
               "order": 12,
+              "visibility": "list",
               "hidden": false,
               "name": "crudapi_tenant_id",
               "label": "Crudapi Tenant Id",
@@ -2489,12 +2715,12 @@
               "defaultvalue": "",
               "validation": null,
               "constraints": null,
-              "relation": null,
-              "visibility": "list"
+              "relation": null
             },
             {
               "id": "crudapi_tenant_slug",
               "order": 13,
+              "visibility": "list",
               "hidden": false,
               "name": "crudapi_tenant_slug",
               "label": "Crudapi Tenant Slug",
@@ -2510,12 +2736,12 @@
               "defaultvalue": "",
               "validation": null,
               "constraints": null,
-              "relation": null,
-              "visibility": "list"
+              "relation": null
             },
             {
               "id": "crudapi_source",
               "order": 14,
+              "visibility": "list",
               "hidden": false,
               "name": "crudapi_source",
               "label": "Crudapi Source",
@@ -2531,12 +2757,12 @@
               "defaultvalue": "",
               "validation": null,
               "constraints": null,
-              "relation": null,
-              "visibility": "list"
+              "relation": null
             },
             {
               "id": "crudadmin_workspace_key_b64",
               "order": 15,
+              "visibility": "list",
               "hidden": false,
               "name": "crudadmin_workspace_key_b64",
               "label": "Crudadmin Workspace Key B64",
@@ -2552,12 +2778,12 @@
               "defaultvalue": "",
               "validation": null,
               "constraints": null,
-              "relation": null,
-              "visibility": "list"
+              "relation": null
             },
             {
               "id": "onboarding_state",
               "order": 16,
+              "visibility": "list",
               "hidden": false,
               "name": "onboarding_state",
               "label": "Onboarding State",
@@ -2573,12 +2799,12 @@
               "defaultvalue": "",
               "validation": null,
               "constraints": null,
-              "relation": null,
-              "visibility": "list"
+              "relation": null
             },
             {
               "id": "onboarding_error",
               "order": 17,
+              "visibility": "list",
               "hidden": false,
               "name": "onboarding_error",
               "label": "Onboarding Error",
@@ -2594,12 +2820,12 @@
               "defaultvalue": "",
               "validation": null,
               "constraints": null,
-              "relation": null,
-              "visibility": "list"
+              "relation": null
             },
             {
               "id": "created_at",
               "order": 18,
+              "visibility": "list",
               "hidden": false,
               "name": "created_at",
               "label": "Created At",
@@ -2615,14 +2841,14 @@
               "defaultvalue": "",
               "validation": null,
               "constraints": null,
-              "relation": null,
-              "visibility": "list"
+              "relation": null
             }
           ],
           "createFields": [
             {
               "id": "slug",
               "order": 0,
+              "visibility": "list",
               "hidden": false,
               "name": "slug",
               "label": "Slug",
@@ -2638,12 +2864,12 @@
               "defaultvalue": "",
               "validation": null,
               "constraints": null,
-              "relation": null,
-              "visibility": "list"
+              "relation": null
             },
             {
               "id": "name",
               "order": 1,
+              "visibility": "list",
               "hidden": false,
               "name": "name",
               "label": "Name",
@@ -2659,12 +2885,12 @@
               "defaultvalue": "",
               "validation": null,
               "constraints": null,
-              "relation": null,
-              "visibility": "list"
+              "relation": null
             },
             {
               "id": "loginlink_tenant_id",
               "order": 2,
+              "visibility": "list",
               "hidden": false,
               "name": "loginlink_tenant_id",
               "label": "Loginlink Tenant Id",
@@ -2680,12 +2906,12 @@
               "defaultvalue": "",
               "validation": null,
               "constraints": null,
-              "relation": null,
-              "visibility": "list"
+              "relation": null
             },
             {
               "id": "loginlink_slug",
               "order": 3,
+              "visibility": "list",
               "hidden": false,
               "name": "loginlink_slug",
               "label": "Loginlink Slug",
@@ -2701,12 +2927,12 @@
               "defaultvalue": "",
               "validation": null,
               "constraints": null,
-              "relation": null,
-              "visibility": "list"
+              "relation": null
             },
             {
               "id": "loginlink_source",
               "order": 4,
+              "visibility": "list",
               "hidden": false,
               "name": "loginlink_source",
               "label": "Loginlink Source",
@@ -2722,12 +2948,12 @@
               "defaultvalue": "",
               "validation": null,
               "constraints": null,
-              "relation": null,
-              "visibility": "list"
+              "relation": null
             },
             {
               "id": "loginlink_app_id",
               "order": 5,
+              "visibility": "list",
               "hidden": false,
               "name": "loginlink_app_id",
               "label": "Loginlink App Id",
@@ -2743,12 +2969,12 @@
               "defaultvalue": "",
               "validation": null,
               "constraints": null,
-              "relation": null,
-              "visibility": "list"
+              "relation": null
             },
             {
               "id": "loginlink_client_id",
               "order": 6,
+              "visibility": "list",
               "hidden": false,
               "name": "loginlink_client_id",
               "label": "Loginlink Client Id",
@@ -2764,12 +2990,12 @@
               "defaultvalue": "",
               "validation": null,
               "constraints": null,
-              "relation": null,
-              "visibility": "list"
+              "relation": null
             },
             {
               "id": "loginlink_client_secret_b64",
               "order": 7,
+              "visibility": "list",
               "hidden": false,
               "name": "loginlink_client_secret_b64",
               "label": "Loginlink Client Secret B64",
@@ -2785,12 +3011,12 @@
               "defaultvalue": "",
               "validation": null,
               "constraints": null,
-              "relation": null,
-              "visibility": "list"
+              "relation": null
             },
             {
               "id": "loginlink_mgmt_client_id",
               "order": 8,
+              "visibility": "list",
               "hidden": false,
               "name": "loginlink_mgmt_client_id",
               "label": "Loginlink Mgmt Client Id",
@@ -2806,12 +3032,12 @@
               "defaultvalue": "",
               "validation": null,
               "constraints": null,
-              "relation": null,
-              "visibility": "list"
+              "relation": null
             },
             {
               "id": "loginlink_mgmt_secret_b64",
               "order": 9,
+              "visibility": "list",
               "hidden": false,
               "name": "loginlink_mgmt_secret_b64",
               "label": "Loginlink Mgmt Secret B64",
@@ -2827,12 +3053,12 @@
               "defaultvalue": "",
               "validation": null,
               "constraints": null,
-              "relation": null,
-              "visibility": "list"
+              "relation": null
             },
             {
               "id": "loginlink_founder_user_id",
               "order": 10,
+              "visibility": "list",
               "hidden": false,
               "name": "loginlink_founder_user_id",
               "label": "Loginlink Founder User Id",
@@ -2848,12 +3074,12 @@
               "defaultvalue": "",
               "validation": null,
               "constraints": null,
-              "relation": null,
-              "visibility": "list"
+              "relation": null
             },
             {
               "id": "crudapi_tenant_id",
               "order": 11,
+              "visibility": "list",
               "hidden": false,
               "name": "crudapi_tenant_id",
               "label": "Crudapi Tenant Id",
@@ -2869,12 +3095,12 @@
               "defaultvalue": "",
               "validation": null,
               "constraints": null,
-              "relation": null,
-              "visibility": "list"
+              "relation": null
             },
             {
               "id": "crudapi_tenant_slug",
               "order": 12,
+              "visibility": "list",
               "hidden": false,
               "name": "crudapi_tenant_slug",
               "label": "Crudapi Tenant Slug",
@@ -2890,12 +3116,12 @@
               "defaultvalue": "",
               "validation": null,
               "constraints": null,
-              "relation": null,
-              "visibility": "list"
+              "relation": null
             },
             {
               "id": "crudapi_source",
               "order": 13,
+              "visibility": "list",
               "hidden": false,
               "name": "crudapi_source",
               "label": "Crudapi Source",
@@ -2911,12 +3137,12 @@
               "defaultvalue": "",
               "validation": null,
               "constraints": null,
-              "relation": null,
-              "visibility": "list"
+              "relation": null
             },
             {
               "id": "crudadmin_workspace_key_b64",
               "order": 14,
+              "visibility": "list",
               "hidden": false,
               "name": "crudadmin_workspace_key_b64",
               "label": "Crudadmin Workspace Key B64",
@@ -2932,12 +3158,12 @@
               "defaultvalue": "",
               "validation": null,
               "constraints": null,
-              "relation": null,
-              "visibility": "list"
+              "relation": null
             },
             {
               "id": "onboarding_state",
               "order": 15,
+              "visibility": "list",
               "hidden": false,
               "name": "onboarding_state",
               "label": "Onboarding State",
@@ -2953,12 +3179,12 @@
               "defaultvalue": "",
               "validation": null,
               "constraints": null,
-              "relation": null,
-              "visibility": "list"
+              "relation": null
             },
             {
               "id": "onboarding_error",
               "order": 16,
+              "visibility": "list",
               "hidden": false,
               "name": "onboarding_error",
               "label": "Onboarding Error",
@@ -2974,12 +3200,12 @@
               "defaultvalue": "",
               "validation": null,
               "constraints": null,
-              "relation": null,
-              "visibility": "list"
+              "relation": null
             },
             {
               "id": "created_at",
               "order": 17,
+              "visibility": "list",
               "hidden": false,
               "name": "created_at",
               "label": "Created At",
@@ -2995,14 +3221,14 @@
               "defaultvalue": "",
               "validation": null,
               "constraints": null,
-              "relation": null,
-              "visibility": "list"
+              "relation": null
             }
           ],
           "editFields": [
             {
               "id": "slug",
               "order": 0,
+              "visibility": "list",
               "hidden": false,
               "name": "slug",
               "label": "Slug",
@@ -3018,12 +3244,12 @@
               "defaultvalue": "",
               "validation": null,
               "constraints": null,
-              "relation": null,
-              "visibility": "list"
+              "relation": null
             },
             {
               "id": "name",
               "order": 1,
+              "visibility": "list",
               "hidden": false,
               "name": "name",
               "label": "Name",
@@ -3039,12 +3265,12 @@
               "defaultvalue": "",
               "validation": null,
               "constraints": null,
-              "relation": null,
-              "visibility": "list"
+              "relation": null
             },
             {
               "id": "loginlink_tenant_id",
               "order": 2,
+              "visibility": "list",
               "hidden": false,
               "name": "loginlink_tenant_id",
               "label": "Loginlink Tenant Id",
@@ -3060,12 +3286,12 @@
               "defaultvalue": "",
               "validation": null,
               "constraints": null,
-              "relation": null,
-              "visibility": "list"
+              "relation": null
             },
             {
               "id": "loginlink_slug",
               "order": 3,
+              "visibility": "list",
               "hidden": false,
               "name": "loginlink_slug",
               "label": "Loginlink Slug",
@@ -3081,12 +3307,12 @@
               "defaultvalue": "",
               "validation": null,
               "constraints": null,
-              "relation": null,
-              "visibility": "list"
+              "relation": null
             },
             {
               "id": "loginlink_source",
               "order": 4,
+              "visibility": "list",
               "hidden": false,
               "name": "loginlink_source",
               "label": "Loginlink Source",
@@ -3102,12 +3328,12 @@
               "defaultvalue": "",
               "validation": null,
               "constraints": null,
-              "relation": null,
-              "visibility": "list"
+              "relation": null
             },
             {
               "id": "loginlink_app_id",
               "order": 5,
+              "visibility": "list",
               "hidden": false,
               "name": "loginlink_app_id",
               "label": "Loginlink App Id",
@@ -3123,12 +3349,12 @@
               "defaultvalue": "",
               "validation": null,
               "constraints": null,
-              "relation": null,
-              "visibility": "list"
+              "relation": null
             },
             {
               "id": "loginlink_client_id",
               "order": 6,
+              "visibility": "list",
               "hidden": false,
               "name": "loginlink_client_id",
               "label": "Loginlink Client Id",
@@ -3144,12 +3370,12 @@
               "defaultvalue": "",
               "validation": null,
               "constraints": null,
-              "relation": null,
-              "visibility": "list"
+              "relation": null
             },
             {
               "id": "loginlink_client_secret_b64",
               "order": 7,
+              "visibility": "list",
               "hidden": false,
               "name": "loginlink_client_secret_b64",
               "label": "Loginlink Client Secret B64",
@@ -3165,12 +3391,12 @@
               "defaultvalue": "",
               "validation": null,
               "constraints": null,
-              "relation": null,
-              "visibility": "list"
+              "relation": null
             },
             {
               "id": "loginlink_mgmt_client_id",
               "order": 8,
+              "visibility": "list",
               "hidden": false,
               "name": "loginlink_mgmt_client_id",
               "label": "Loginlink Mgmt Client Id",
@@ -3186,12 +3412,12 @@
               "defaultvalue": "",
               "validation": null,
               "constraints": null,
-              "relation": null,
-              "visibility": "list"
+              "relation": null
             },
             {
               "id": "loginlink_mgmt_secret_b64",
               "order": 9,
+              "visibility": "list",
               "hidden": false,
               "name": "loginlink_mgmt_secret_b64",
               "label": "Loginlink Mgmt Secret B64",
@@ -3207,12 +3433,12 @@
               "defaultvalue": "",
               "validation": null,
               "constraints": null,
-              "relation": null,
-              "visibility": "list"
+              "relation": null
             },
             {
               "id": "loginlink_founder_user_id",
               "order": 10,
+              "visibility": "list",
               "hidden": false,
               "name": "loginlink_founder_user_id",
               "label": "Loginlink Founder User Id",
@@ -3228,12 +3454,12 @@
               "defaultvalue": "",
               "validation": null,
               "constraints": null,
-              "relation": null,
-              "visibility": "list"
+              "relation": null
             },
             {
               "id": "crudapi_tenant_id",
               "order": 11,
+              "visibility": "list",
               "hidden": false,
               "name": "crudapi_tenant_id",
               "label": "Crudapi Tenant Id",
@@ -3249,12 +3475,12 @@
               "defaultvalue": "",
               "validation": null,
               "constraints": null,
-              "relation": null,
-              "visibility": "list"
+              "relation": null
             },
             {
               "id": "crudapi_tenant_slug",
               "order": 12,
+              "visibility": "list",
               "hidden": false,
               "name": "crudapi_tenant_slug",
               "label": "Crudapi Tenant Slug",
@@ -3270,12 +3496,12 @@
               "defaultvalue": "",
               "validation": null,
               "constraints": null,
-              "relation": null,
-              "visibility": "list"
+              "relation": null
             },
             {
               "id": "crudapi_source",
               "order": 13,
+              "visibility": "list",
               "hidden": false,
               "name": "crudapi_source",
               "label": "Crudapi Source",
@@ -3291,12 +3517,12 @@
               "defaultvalue": "",
               "validation": null,
               "constraints": null,
-              "relation": null,
-              "visibility": "list"
+              "relation": null
             },
             {
               "id": "crudadmin_workspace_key_b64",
               "order": 14,
+              "visibility": "list",
               "hidden": false,
               "name": "crudadmin_workspace_key_b64",
               "label": "Crudadmin Workspace Key B64",
@@ -3312,12 +3538,12 @@
               "defaultvalue": "",
               "validation": null,
               "constraints": null,
-              "relation": null,
-              "visibility": "list"
+              "relation": null
             },
             {
               "id": "onboarding_state",
               "order": 15,
+              "visibility": "list",
               "hidden": false,
               "name": "onboarding_state",
               "label": "Onboarding State",
@@ -3333,12 +3559,12 @@
               "defaultvalue": "",
               "validation": null,
               "constraints": null,
-              "relation": null,
-              "visibility": "list"
+              "relation": null
             },
             {
               "id": "onboarding_error",
               "order": 16,
+              "visibility": "list",
               "hidden": false,
               "name": "onboarding_error",
               "label": "Onboarding Error",
@@ -3354,12 +3580,12 @@
               "defaultvalue": "",
               "validation": null,
               "constraints": null,
-              "relation": null,
-              "visibility": "list"
+              "relation": null
             },
             {
               "id": "created_at",
               "order": 17,
+              "visibility": "list",
               "hidden": false,
               "name": "created_at",
               "label": "Created At",
@@ -3375,16 +3601,16 @@
               "defaultvalue": "",
               "validation": null,
               "constraints": null,
-              "relation": null,
-              "visibility": "list"
+              "relation": null
             }
           ],
+          "pagination": true,
           "ui": {
             "icon": "building",
             "color": "blue"
           },
           "list": {
-            "pageSize": 50,
+            "pageSize": 20,
             "defaultSort": {
               "field": "id",
               "direction": "asc"
@@ -3431,7 +3657,8 @@
               "onboarding_error",
               "created_at"
             ]
-          }
+          },
+          "isSearchRealtime": true
         },
         {
           "id": "user_preferences",
@@ -3442,10 +3669,41 @@
           "Identifier": "id",
           "description": "User preferences",
           "features": {},
+          "viewFields": [
+            {
+              "name": "id",
+              "label": "id"
+            },
+            {
+              "name": "org_id",
+              "label": "org_id"
+            },
+            {
+              "name": "loginlink_user_id",
+              "label": "loginlink_user_id"
+            },
+            {
+              "name": "session_recheck_interval_min",
+              "label": "session_recheck_interval_min"
+            },
+            {
+              "name": "remember_me_enabled",
+              "label": "remember_me_enabled"
+            },
+            {
+              "name": "created_at",
+              "label": "created_at"
+            },
+            {
+              "name": "updated_at",
+              "label": "updated_at"
+            }
+          ],
           "displayFields": [
             {
               "id": "id",
               "order": 0,
+              "visibility": "list",
               "hidden": false,
               "name": "id",
               "label": "Id",
@@ -3461,12 +3719,12 @@
               "defaultvalue": "",
               "validation": null,
               "constraints": null,
-              "relation": null,
-              "visibility": "list"
+              "relation": null
             },
             {
               "id": "org_id",
               "order": 1,
+              "visibility": "list",
               "hidden": false,
               "name": "org_id",
               "label": "Org Id",
@@ -3493,12 +3751,12 @@
                 "searchable": true,
                 "filter": null,
                 "limit": 5
-              },
-              "visibility": "list"
+              }
             },
             {
               "id": "loginlink_user_id",
               "order": 2,
+              "visibility": "list",
               "hidden": false,
               "name": "loginlink_user_id",
               "label": "Loginlink User Id",
@@ -3514,12 +3772,12 @@
               "defaultvalue": "",
               "validation": null,
               "constraints": null,
-              "relation": null,
-              "visibility": "list"
+              "relation": null
             },
             {
               "id": "session_recheck_interval_min",
               "order": 3,
+              "visibility": "list",
               "hidden": false,
               "name": "session_recheck_interval_min",
               "label": "Session Recheck Interval Min",
@@ -3540,12 +3798,12 @@
                 "pattern": null
               },
               "constraints": null,
-              "relation": null,
-              "visibility": "list"
+              "relation": null
             },
             {
               "id": "remember_me_enabled",
               "order": 4,
+              "visibility": "list",
               "hidden": false,
               "name": "remember_me_enabled",
               "label": "Remember Me Enabled",
@@ -3566,12 +3824,12 @@
                 "pattern": null
               },
               "constraints": null,
-              "relation": null,
-              "visibility": "list"
+              "relation": null
             },
             {
               "id": "created_at",
               "order": 5,
+              "visibility": "list",
               "hidden": false,
               "name": "created_at",
               "label": "Created At",
@@ -3587,14 +3845,14 @@
               "defaultvalue": "",
               "validation": null,
               "constraints": null,
-              "relation": null,
-              "visibility": "list"
+              "relation": null
             }
           ],
           "createFields": [
             {
               "id": "org_id",
               "order": 0,
+              "visibility": "list",
               "hidden": false,
               "name": "org_id",
               "label": "Org Id",
@@ -3621,12 +3879,12 @@
                 "searchable": true,
                 "filter": null,
                 "limit": 5
-              },
-              "visibility": "list"
+              }
             },
             {
               "id": "loginlink_user_id",
               "order": 1,
+              "visibility": "list",
               "hidden": false,
               "name": "loginlink_user_id",
               "label": "Loginlink User Id",
@@ -3642,12 +3900,12 @@
               "defaultvalue": "",
               "validation": null,
               "constraints": null,
-              "relation": null,
-              "visibility": "list"
+              "relation": null
             },
             {
               "id": "session_recheck_interval_min",
               "order": 2,
+              "visibility": "list",
               "hidden": false,
               "name": "session_recheck_interval_min",
               "label": "Session Recheck Interval Min",
@@ -3668,12 +3926,12 @@
                 "pattern": null
               },
               "constraints": null,
-              "relation": null,
-              "visibility": "list"
+              "relation": null
             },
             {
               "id": "remember_me_enabled",
               "order": 3,
+              "visibility": "list",
               "hidden": false,
               "name": "remember_me_enabled",
               "label": "Remember Me Enabled",
@@ -3694,12 +3952,12 @@
                 "pattern": null
               },
               "constraints": null,
-              "relation": null,
-              "visibility": "list"
+              "relation": null
             },
             {
               "id": "created_at",
               "order": 4,
+              "visibility": "list",
               "hidden": false,
               "name": "created_at",
               "label": "Created At",
@@ -3715,14 +3973,14 @@
               "defaultvalue": "",
               "validation": null,
               "constraints": null,
-              "relation": null,
-              "visibility": "list"
+              "relation": null
             }
           ],
           "editFields": [
             {
               "id": "org_id",
               "order": 0,
+              "visibility": "list",
               "hidden": false,
               "name": "org_id",
               "label": "Org Id",
@@ -3749,12 +4007,12 @@
                 "searchable": true,
                 "filter": null,
                 "limit": 5
-              },
-              "visibility": "list"
+              }
             },
             {
               "id": "loginlink_user_id",
               "order": 1,
+              "visibility": "list",
               "hidden": false,
               "name": "loginlink_user_id",
               "label": "Loginlink User Id",
@@ -3770,12 +4028,12 @@
               "defaultvalue": "",
               "validation": null,
               "constraints": null,
-              "relation": null,
-              "visibility": "list"
+              "relation": null
             },
             {
               "id": "session_recheck_interval_min",
               "order": 2,
+              "visibility": "list",
               "hidden": false,
               "name": "session_recheck_interval_min",
               "label": "Session Recheck Interval Min",
@@ -3796,12 +4054,12 @@
                 "pattern": null
               },
               "constraints": null,
-              "relation": null,
-              "visibility": "list"
+              "relation": null
             },
             {
               "id": "remember_me_enabled",
               "order": 3,
+              "visibility": "list",
               "hidden": false,
               "name": "remember_me_enabled",
               "label": "Remember Me Enabled",
@@ -3822,12 +4080,12 @@
                 "pattern": null
               },
               "constraints": null,
-              "relation": null,
-              "visibility": "list"
+              "relation": null
             },
             {
               "id": "created_at",
               "order": 4,
+              "visibility": "list",
               "hidden": false,
               "name": "created_at",
               "label": "Created At",
@@ -3843,10 +4101,10 @@
               "defaultvalue": "",
               "validation": null,
               "constraints": null,
-              "relation": null,
-              "visibility": "list"
+              "relation": null
             }
           ],
+          "pagination": true,
           "ui": {
             "icon": "user",
             "color": "green"
@@ -3875,7 +4133,8 @@
               "created_at",
               "updated_at"
             ]
-          }
+          },
+          "isSearchRealtime": false
         }
       ]
     },
@@ -3893,16 +4152,43 @@
         {
           "id": "session_tokens",
           "order": 0,
-          "hidden": true,
+          "hidden": false,
           "table": "session_tokens",
           "label": "session_tokens",
           "Identifier": "id",
           "description": "Session tokens",
           "features": {},
+          "viewFields": [
+            {
+              "name": "id",
+              "label": "id"
+            },
+            {
+              "name": "session_id",
+              "label": "session_id"
+            },
+            {
+              "name": "database_connection_id",
+              "label": "database_connection_id"
+            },
+            {
+              "name": "tokens_b64",
+              "label": "tokens_b64"
+            },
+            {
+              "name": "expires_at",
+              "label": "expires_at"
+            },
+            {
+              "name": "updated_at",
+              "label": "updated_at"
+            }
+          ],
           "displayFields": [
             {
               "id": "id",
               "order": 0,
+              "visibility": "list",
               "hidden": false,
               "name": "id",
               "label": "Id",
@@ -3918,12 +4204,12 @@
               "defaultvalue": "",
               "validation": null,
               "constraints": null,
-              "relation": null,
-              "visibility": "list"
+              "relation": null
             },
             {
               "id": "session_id",
               "order": 1,
+              "visibility": "list",
               "hidden": false,
               "name": "session_id",
               "label": "Session Id",
@@ -3939,12 +4225,12 @@
               "defaultvalue": "",
               "validation": null,
               "constraints": null,
-              "relation": null,
-              "visibility": "list"
+              "relation": null
             },
             {
               "id": "database_connection_id",
               "order": 2,
+              "visibility": "list",
               "hidden": false,
               "name": "database_connection_id",
               "label": "Database Connection Id",
@@ -3960,12 +4246,12 @@
               "defaultvalue": "",
               "validation": null,
               "constraints": null,
-              "relation": null,
-              "visibility": "list"
+              "relation": null
             },
             {
               "id": "tokens_b64",
               "order": 3,
+              "visibility": "list",
               "hidden": false,
               "name": "tokens_b64",
               "label": "Tokens B64",
@@ -3981,12 +4267,12 @@
               "defaultvalue": "",
               "validation": null,
               "constraints": null,
-              "relation": null,
-              "visibility": "list"
+              "relation": null
             },
             {
               "id": "expires_at",
               "order": 4,
+              "visibility": "list",
               "hidden": false,
               "name": "expires_at",
               "label": "Expires At",
@@ -4002,14 +4288,14 @@
               "defaultvalue": "",
               "validation": null,
               "constraints": null,
-              "relation": null,
-              "visibility": "list"
+              "relation": null
             }
           ],
           "createFields": [
             {
               "id": "session_id",
               "order": 0,
+              "visibility": "list",
               "hidden": false,
               "name": "session_id",
               "label": "Session Id",
@@ -4025,12 +4311,12 @@
               "defaultvalue": "",
               "validation": null,
               "constraints": null,
-              "relation": null,
-              "visibility": "list"
+              "relation": null
             },
             {
               "id": "database_connection_id",
               "order": 1,
+              "visibility": "list",
               "hidden": false,
               "name": "database_connection_id",
               "label": "Database Connection Id",
@@ -4046,12 +4332,12 @@
               "defaultvalue": "",
               "validation": null,
               "constraints": null,
-              "relation": null,
-              "visibility": "list"
+              "relation": null
             },
             {
               "id": "tokens_b64",
               "order": 2,
+              "visibility": "list",
               "hidden": false,
               "name": "tokens_b64",
               "label": "Tokens B64",
@@ -4067,12 +4353,12 @@
               "defaultvalue": "",
               "validation": null,
               "constraints": null,
-              "relation": null,
-              "visibility": "list"
+              "relation": null
             },
             {
               "id": "expires_at",
               "order": 3,
+              "visibility": "list",
               "hidden": false,
               "name": "expires_at",
               "label": "Expires At",
@@ -4088,14 +4374,14 @@
               "defaultvalue": "",
               "validation": null,
               "constraints": null,
-              "relation": null,
-              "visibility": "list"
+              "relation": null
             }
           ],
           "editFields": [
             {
               "id": "session_id",
               "order": 0,
+              "visibility": "list",
               "hidden": false,
               "name": "session_id",
               "label": "Session Id",
@@ -4111,12 +4397,12 @@
               "defaultvalue": "",
               "validation": null,
               "constraints": null,
-              "relation": null,
-              "visibility": "list"
+              "relation": null
             },
             {
               "id": "database_connection_id",
               "order": 1,
+              "visibility": "list",
               "hidden": false,
               "name": "database_connection_id",
               "label": "Database Connection Id",
@@ -4132,12 +4418,12 @@
               "defaultvalue": "",
               "validation": null,
               "constraints": null,
-              "relation": null,
-              "visibility": "list"
+              "relation": null
             },
             {
               "id": "tokens_b64",
               "order": 2,
+              "visibility": "list",
               "hidden": false,
               "name": "tokens_b64",
               "label": "Tokens B64",
@@ -4153,12 +4439,12 @@
               "defaultvalue": "",
               "validation": null,
               "constraints": null,
-              "relation": null,
-              "visibility": "list"
+              "relation": null
             },
             {
               "id": "expires_at",
               "order": 3,
+              "visibility": "list",
               "hidden": false,
               "name": "expires_at",
               "label": "Expires At",
@@ -4174,10 +4460,10 @@
               "defaultvalue": "",
               "validation": null,
               "constraints": null,
-              "relation": null,
-              "visibility": "list"
+              "relation": null
             }
           ],
+          "pagination": true,
           "ui": {
             "icon": "key",
             "color": "blue"
@@ -4204,7 +4490,8 @@
               "expires_at",
               "updated_at"
             ]
-          }
+          },
+          "isSearchRealtime": false
         }
       ]
     }
