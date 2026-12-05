@@ -2540,6 +2540,20 @@
               "created_at",
               "updated_at"
             ]
+          },
+          "detail": {
+            "related": [
+              {
+                "entity": "tax_jurisdictions",
+                "via": "tax_system_id",
+                "label": "Tax jurisdictions"
+              },
+              {
+                "entity": "tax_profiles",
+                "via": "tax_system_id",
+                "label": "Tax profiles"
+              }
+            ]
           }
         }
       ]
