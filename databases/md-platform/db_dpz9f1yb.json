@@ -21,6 +21,7 @@
           "hidden": false,
           "table": "tax_jurisdictions",
           "label": "tax_jurisdictions",
+          "labelSingular": "Jurisdiction",
           "Identifier": "id",
           "description": "",
           "features": {},
@@ -40,7 +41,7 @@
               "required": true,
               "readOnly": true,
               "options": null,
-              "defaultvalue": "",
+              "default": null,
               "validation": {
                 "min": -2147483648,
                 "max": 2147483647,
@@ -48,7 +49,11 @@
                 "pattern": null
               },
               "constraints": null,
-              "relation": null
+              "relation": null,
+              "auto": "increment",
+              "unique": false,
+              "uniqueWith": null,
+              "nullable": false
             },
             {
               "id": "region_ref",
@@ -65,10 +70,19 @@
               "required": true,
               "readOnly": false,
               "options": null,
-              "defaultvalue": "",
-              "validation": null,
+              "default": null,
+              "validation": {
+                "min": null,
+                "max": null,
+                "maxLength": 10,
+                "pattern": null
+              },
               "constraints": null,
-              "relation": null
+              "relation": null,
+              "auto": null,
+              "unique": false,
+              "uniqueWith": null,
+              "nullable": false
             },
             {
               "id": "country_iso",
@@ -85,10 +99,19 @@
               "required": true,
               "readOnly": false,
               "options": null,
-              "defaultvalue": "",
-              "validation": null,
+              "default": null,
+              "validation": {
+                "min": null,
+                "max": null,
+                "maxLength": 2,
+                "pattern": null
+              },
               "constraints": null,
-              "relation": null
+              "relation": null,
+              "auto": null,
+              "unique": false,
+              "uniqueWith": null,
+              "nullable": false
             },
             {
               "id": "tax_system_id",
@@ -105,7 +128,7 @@
               "required": true,
               "readOnly": false,
               "options": null,
-              "defaultvalue": "",
+              "default": null,
               "validation": {
                 "min": -2147483648,
                 "max": 2147483647,
@@ -125,7 +148,11 @@
                 "searchable": true,
                 "filter": null,
                 "limit": 5
-              }
+              },
+              "auto": null,
+              "unique": false,
+              "uniqueWith": null,
+              "nullable": false
             },
             {
               "id": "tax_region_code",
@@ -142,10 +169,19 @@
               "required": false,
               "readOnly": false,
               "options": null,
-              "defaultvalue": "",
-              "validation": null,
+              "default": null,
+              "validation": {
+                "min": null,
+                "max": null,
+                "maxLength": 10,
+                "pattern": null
+              },
               "constraints": null,
-              "relation": null
+              "relation": null,
+              "auto": null,
+              "unique": false,
+              "uniqueWith": null,
+              "nullable": true
             },
             {
               "id": "tax_region_name",
@@ -162,10 +198,19 @@
               "required": false,
               "readOnly": false,
               "options": null,
-              "defaultvalue": "",
-              "validation": null,
+              "default": null,
+              "validation": {
+                "min": null,
+                "max": null,
+                "maxLength": 100,
+                "pattern": null
+              },
               "constraints": null,
-              "relation": null
+              "relation": null,
+              "auto": null,
+              "unique": false,
+              "uniqueWith": null,
+              "nullable": true
             },
             {
               "id": "jurisdiction_type",
@@ -203,10 +248,19 @@
                   "Color": null
                 }
               ],
-              "defaultvalue": "",
-              "validation": null,
+              "default": "STATE",
+              "validation": {
+                "min": null,
+                "max": null,
+                "maxLength": 9,
+                "pattern": null
+              },
               "constraints": null,
-              "relation": null
+              "relation": null,
+              "auto": null,
+              "unique": false,
+              "uniqueWith": null,
+              "nullable": true
             },
             {
               "id": "is_union_territory",
@@ -223,7 +277,7 @@
               "required": false,
               "readOnly": false,
               "options": null,
-              "defaultvalue": "",
+              "default": "0",
               "validation": {
                 "min": -128,
                 "max": 127,
@@ -231,7 +285,11 @@
                 "pattern": null
               },
               "constraints": null,
-              "relation": null
+              "relation": null,
+              "auto": null,
+              "unique": false,
+              "uniqueWith": null,
+              "nullable": true
             },
             {
               "id": "effective_from",
@@ -248,10 +306,14 @@
               "required": false,
               "readOnly": false,
               "options": null,
-              "defaultvalue": "",
+              "default": null,
               "validation": null,
               "constraints": null,
-              "relation": null
+              "relation": null,
+              "auto": null,
+              "unique": false,
+              "uniqueWith": null,
+              "nullable": true
             },
             {
               "id": "effective_to",
@@ -268,10 +330,14 @@
               "required": false,
               "readOnly": false,
               "options": null,
-              "defaultvalue": "",
+              "default": null,
               "validation": null,
               "constraints": null,
-              "relation": null
+              "relation": null,
+              "auto": null,
+              "unique": false,
+              "uniqueWith": null,
+              "nullable": true
             },
             {
               "id": "created_at",
@@ -288,10 +354,14 @@
               "required": false,
               "readOnly": false,
               "options": null,
-              "defaultvalue": "",
+              "default": null,
               "validation": null,
               "constraints": null,
-              "relation": null
+              "relation": null,
+              "auto": null,
+              "unique": false,
+              "uniqueWith": null,
+              "nullable": true
             }
           ],
           "createFields": [
@@ -310,10 +380,19 @@
               "required": true,
               "readOnly": false,
               "options": null,
-              "defaultvalue": "",
-              "validation": null,
+              "default": null,
+              "validation": {
+                "min": null,
+                "max": null,
+                "maxLength": 10,
+                "pattern": null
+              },
               "constraints": null,
-              "relation": null
+              "relation": null,
+              "auto": null,
+              "unique": false,
+              "uniqueWith": null,
+              "nullable": false
             },
             {
               "id": "country_iso",
@@ -330,10 +409,19 @@
               "required": true,
               "readOnly": false,
               "options": null,
-              "defaultvalue": "",
-              "validation": null,
+              "default": null,
+              "validation": {
+                "min": null,
+                "max": null,
+                "maxLength": 2,
+                "pattern": null
+              },
               "constraints": null,
-              "relation": null
+              "relation": null,
+              "auto": null,
+              "unique": false,
+              "uniqueWith": null,
+              "nullable": false
             },
             {
               "id": "tax_system_id",
@@ -350,7 +438,7 @@
               "required": true,
               "readOnly": false,
               "options": null,
-              "defaultvalue": "",
+              "default": null,
               "validation": {
                 "min": -2147483648,
                 "max": 2147483647,
@@ -370,7 +458,11 @@
                 "searchable": true,
                 "filter": null,
                 "limit": 5
-              }
+              },
+              "auto": null,
+              "unique": false,
+              "uniqueWith": null,
+              "nullable": false
             },
             {
               "id": "tax_region_code",
@@ -387,10 +479,19 @@
               "required": false,
               "readOnly": false,
               "options": null,
-              "defaultvalue": "",
-              "validation": null,
+              "default": null,
+              "validation": {
+                "min": null,
+                "max": null,
+                "maxLength": 10,
+                "pattern": null
+              },
               "constraints": null,
-              "relation": null
+              "relation": null,
+              "auto": null,
+              "unique": false,
+              "uniqueWith": null,
+              "nullable": true
             },
             {
               "id": "tax_region_name",
@@ -407,10 +508,19 @@
               "required": false,
               "readOnly": false,
               "options": null,
-              "defaultvalue": "",
-              "validation": null,
+              "default": null,
+              "validation": {
+                "min": null,
+                "max": null,
+                "maxLength": 100,
+                "pattern": null
+              },
               "constraints": null,
-              "relation": null
+              "relation": null,
+              "auto": null,
+              "unique": false,
+              "uniqueWith": null,
+              "nullable": true
             },
             {
               "id": "jurisdiction_type",
@@ -448,10 +558,19 @@
                   "Color": null
                 }
               ],
-              "defaultvalue": "",
-              "validation": null,
+              "default": "STATE",
+              "validation": {
+                "min": null,
+                "max": null,
+                "maxLength": 9,
+                "pattern": null
+              },
               "constraints": null,
-              "relation": null
+              "relation": null,
+              "auto": null,
+              "unique": false,
+              "uniqueWith": null,
+              "nullable": true
             },
             {
               "id": "is_union_territory",
@@ -468,7 +587,7 @@
               "required": false,
               "readOnly": false,
               "options": null,
-              "defaultvalue": "",
+              "default": "0",
               "validation": {
                 "min": -128,
                 "max": 127,
@@ -476,7 +595,11 @@
                 "pattern": null
               },
               "constraints": null,
-              "relation": null
+              "relation": null,
+              "auto": null,
+              "unique": false,
+              "uniqueWith": null,
+              "nullable": true
             },
             {
               "id": "effective_from",
@@ -493,10 +616,14 @@
               "required": false,
               "readOnly": false,
               "options": null,
-              "defaultvalue": "",
+              "default": null,
               "validation": null,
               "constraints": null,
-              "relation": null
+              "relation": null,
+              "auto": null,
+              "unique": false,
+              "uniqueWith": null,
+              "nullable": true
             },
             {
               "id": "effective_to",
@@ -513,10 +640,14 @@
               "required": false,
               "readOnly": false,
               "options": null,
-              "defaultvalue": "",
+              "default": null,
               "validation": null,
               "constraints": null,
-              "relation": null
+              "relation": null,
+              "auto": null,
+              "unique": false,
+              "uniqueWith": null,
+              "nullable": true
             },
             {
               "id": "created_at",
@@ -533,10 +664,14 @@
               "required": false,
               "readOnly": false,
               "options": null,
-              "defaultvalue": "",
+              "default": null,
               "validation": null,
               "constraints": null,
-              "relation": null
+              "relation": null,
+              "auto": null,
+              "unique": false,
+              "uniqueWith": null,
+              "nullable": true
             }
           ],
           "editFields": [
@@ -555,10 +690,19 @@
               "required": true,
               "readOnly": false,
               "options": null,
-              "defaultvalue": "",
-              "validation": null,
+              "default": null,
+              "validation": {
+                "min": null,
+                "max": null,
+                "maxLength": 10,
+                "pattern": null
+              },
               "constraints": null,
-              "relation": null
+              "relation": null,
+              "auto": null,
+              "unique": false,
+              "uniqueWith": null,
+              "nullable": false
             },
             {
               "id": "country_iso",
@@ -575,10 +719,19 @@
               "required": true,
               "readOnly": false,
               "options": null,
-              "defaultvalue": "",
-              "validation": null,
+              "default": null,
+              "validation": {
+                "min": null,
+                "max": null,
+                "maxLength": 2,
+                "pattern": null
+              },
               "constraints": null,
-              "relation": null
+              "relation": null,
+              "auto": null,
+              "unique": false,
+              "uniqueWith": null,
+              "nullable": false
             },
             {
               "id": "tax_system_id",
@@ -595,7 +748,7 @@
               "required": true,
               "readOnly": false,
               "options": null,
-              "defaultvalue": "",
+              "default": null,
               "validation": {
                 "min": -2147483648,
                 "max": 2147483647,
@@ -615,7 +768,11 @@
                 "searchable": true,
                 "filter": null,
                 "limit": 5
-              }
+              },
+              "auto": null,
+              "unique": false,
+              "uniqueWith": null,
+              "nullable": false
             },
             {
               "id": "tax_region_code",
@@ -632,10 +789,19 @@
               "required": false,
               "readOnly": false,
               "options": null,
-              "defaultvalue": "",
-              "validation": null,
+              "default": null,
+              "validation": {
+                "min": null,
+                "max": null,
+                "maxLength": 10,
+                "pattern": null
+              },
               "constraints": null,
-              "relation": null
+              "relation": null,
+              "auto": null,
+              "unique": false,
+              "uniqueWith": null,
+              "nullable": true
             },
             {
               "id": "tax_region_name",
@@ -652,10 +818,19 @@
               "required": false,
               "readOnly": false,
               "options": null,
-              "defaultvalue": "",
-              "validation": null,
+              "default": null,
+              "validation": {
+                "min": null,
+                "max": null,
+                "maxLength": 100,
+                "pattern": null
+              },
               "constraints": null,
-              "relation": null
+              "relation": null,
+              "auto": null,
+              "unique": false,
+              "uniqueWith": null,
+              "nullable": true
             },
             {
               "id": "jurisdiction_type",
@@ -693,10 +868,19 @@
                   "Color": null
                 }
               ],
-              "defaultvalue": "",
-              "validation": null,
+              "default": "STATE",
+              "validation": {
+                "min": null,
+                "max": null,
+                "maxLength": 9,
+                "pattern": null
+              },
               "constraints": null,
-              "relation": null
+              "relation": null,
+              "auto": null,
+              "unique": false,
+              "uniqueWith": null,
+              "nullable": true
             },
             {
               "id": "is_union_territory",
@@ -713,7 +897,7 @@
               "required": false,
               "readOnly": false,
               "options": null,
-              "defaultvalue": "",
+              "default": "0",
               "validation": {
                 "min": -128,
                 "max": 127,
@@ -721,7 +905,11 @@
                 "pattern": null
               },
               "constraints": null,
-              "relation": null
+              "relation": null,
+              "auto": null,
+              "unique": false,
+              "uniqueWith": null,
+              "nullable": true
             },
             {
               "id": "effective_from",
@@ -738,10 +926,14 @@
               "required": false,
               "readOnly": false,
               "options": null,
-              "defaultvalue": "",
+              "default": null,
               "validation": null,
               "constraints": null,
-              "relation": null
+              "relation": null,
+              "auto": null,
+              "unique": false,
+              "uniqueWith": null,
+              "nullable": true
             },
             {
               "id": "effective_to",
@@ -758,10 +950,14 @@
               "required": false,
               "readOnly": false,
               "options": null,
-              "defaultvalue": "",
+              "default": null,
               "validation": null,
               "constraints": null,
-              "relation": null
+              "relation": null,
+              "auto": null,
+              "unique": false,
+              "uniqueWith": null,
+              "nullable": true
             },
             {
               "id": "created_at",
@@ -778,10 +974,14 @@
               "required": false,
               "readOnly": false,
               "options": null,
-              "defaultvalue": "",
+              "default": null,
               "validation": null,
               "constraints": null,
-              "relation": null
+              "relation": null,
+              "auto": null,
+              "unique": false,
+              "uniqueWith": null,
+              "nullable": true
             }
           ],
           "ui": {
@@ -822,7 +1022,9 @@
               "created_at",
               "updated_at"
             ]
-          }
+          },
+          "kind": "lines",
+          "parentField": "tax_system_id"
         },
         {
           "id": "tax_profiles",
@@ -830,6 +1032,7 @@
           "hidden": false,
           "table": "tax_profiles",
           "label": "tax_profiles",
+          "labelSingular": "Profile",
           "Identifier": "id",
           "description": "",
           "features": {},
@@ -849,7 +1052,7 @@
               "required": true,
               "readOnly": true,
               "options": null,
-              "defaultvalue": "",
+              "default": null,
               "validation": {
                 "min": -2147483648,
                 "max": 2147483647,
@@ -857,7 +1060,11 @@
                 "pattern": null
               },
               "constraints": null,
-              "relation": null
+              "relation": null,
+              "auto": "increment",
+              "unique": false,
+              "uniqueWith": null,
+              "nullable": false
             },
             {
               "id": "tenant_id",
@@ -874,10 +1081,21 @@
               "required": true,
               "readOnly": false,
               "options": null,
-              "defaultvalue": "",
-              "validation": null,
+              "default": null,
+              "validation": {
+                "min": null,
+                "max": null,
+                "maxLength": 36,
+                "pattern": null
+              },
               "constraints": null,
-              "relation": null
+              "relation": null,
+              "auto": null,
+              "unique": true,
+              "uniqueWith": [
+                "profile_name"
+              ],
+              "nullable": false
             },
             {
               "id": "profile_name",
@@ -894,10 +1112,21 @@
               "required": true,
               "readOnly": false,
               "options": null,
-              "defaultvalue": "",
-              "validation": null,
+              "default": "Default Tax Profile",
+              "validation": {
+                "min": null,
+                "max": null,
+                "maxLength": 100,
+                "pattern": null
+              },
               "constraints": null,
-              "relation": null
+              "relation": null,
+              "auto": null,
+              "unique": true,
+              "uniqueWith": [
+                "tenant_id"
+              ],
+              "nullable": false
             },
             {
               "id": "tax_system_id",
@@ -914,7 +1143,7 @@
               "required": false,
               "readOnly": false,
               "options": null,
-              "defaultvalue": "",
+              "default": null,
               "validation": {
                 "min": -2147483648,
                 "max": 2147483647,
@@ -934,7 +1163,11 @@
                 "searchable": true,
                 "filter": null,
                 "limit": 5
-              }
+              },
+              "auto": null,
+              "unique": false,
+              "uniqueWith": null,
+              "nullable": true
             },
             {
               "id": "gstin",
@@ -951,10 +1184,19 @@
               "required": false,
               "readOnly": false,
               "options": null,
-              "defaultvalue": "",
-              "validation": null,
+              "default": null,
+              "validation": {
+                "min": null,
+                "max": null,
+                "maxLength": 20,
+                "pattern": null
+              },
               "constraints": null,
-              "relation": null
+              "relation": null,
+              "auto": null,
+              "unique": false,
+              "uniqueWith": null,
+              "nullable": true
             },
             {
               "id": "business_state",
@@ -971,10 +1213,19 @@
               "required": false,
               "readOnly": false,
               "options": null,
-              "defaultvalue": "",
-              "validation": null,
+              "default": null,
+              "validation": {
+                "min": null,
+                "max": null,
+                "maxLength": 10,
+                "pattern": null
+              },
               "constraints": null,
-              "relation": null
+              "relation": null,
+              "auto": null,
+              "unique": false,
+              "uniqueWith": null,
+              "nullable": true
             },
             {
               "id": "default_tax_rate",
@@ -991,10 +1242,19 @@
               "required": false,
               "readOnly": false,
               "options": null,
-              "defaultvalue": "",
-              "validation": null,
+              "default": null,
+              "validation": {
+                "min": -999.99,
+                "max": 999.99,
+                "maxLength": null,
+                "pattern": null
+              },
               "constraints": null,
-              "relation": null
+              "relation": null,
+              "auto": null,
+              "unique": false,
+              "uniqueWith": null,
+              "nullable": true
             },
             {
               "id": "active",
@@ -1011,7 +1271,7 @@
               "required": false,
               "readOnly": false,
               "options": null,
-              "defaultvalue": "",
+              "default": "1",
               "validation": {
                 "min": -128,
                 "max": 127,
@@ -1019,7 +1279,11 @@
                 "pattern": null
               },
               "constraints": null,
-              "relation": null
+              "relation": null,
+              "auto": null,
+              "unique": false,
+              "uniqueWith": null,
+              "nullable": true
             },
             {
               "id": "created_at",
@@ -1036,10 +1300,14 @@
               "required": false,
               "readOnly": false,
               "options": null,
-              "defaultvalue": "",
+              "default": null,
               "validation": null,
               "constraints": null,
-              "relation": null
+              "relation": null,
+              "auto": null,
+              "unique": false,
+              "uniqueWith": null,
+              "nullable": true
             }
           ],
           "createFields": [
@@ -1058,10 +1326,21 @@
               "required": true,
               "readOnly": false,
               "options": null,
-              "defaultvalue": "",
-              "validation": null,
+              "default": null,
+              "validation": {
+                "min": null,
+                "max": null,
+                "maxLength": 36,
+                "pattern": null
+              },
               "constraints": null,
-              "relation": null
+              "relation": null,
+              "auto": null,
+              "unique": true,
+              "uniqueWith": [
+                "profile_name"
+              ],
+              "nullable": false
             },
             {
               "id": "profile_name",
@@ -1078,10 +1357,21 @@
               "required": true,
               "readOnly": false,
               "options": null,
-              "defaultvalue": "",
-              "validation": null,
+              "default": "Default Tax Profile",
+              "validation": {
+                "min": null,
+                "max": null,
+                "maxLength": 100,
+                "pattern": null
+              },
               "constraints": null,
-              "relation": null
+              "relation": null,
+              "auto": null,
+              "unique": true,
+              "uniqueWith": [
+                "tenant_id"
+              ],
+              "nullable": false
             },
             {
               "id": "tax_system_id",
@@ -1098,7 +1388,7 @@
               "required": false,
               "readOnly": false,
               "options": null,
-              "defaultvalue": "",
+              "default": null,
               "validation": {
                 "min": -2147483648,
                 "max": 2147483647,
@@ -1118,7 +1408,11 @@
                 "searchable": true,
                 "filter": null,
                 "limit": 5
-              }
+              },
+              "auto": null,
+              "unique": false,
+              "uniqueWith": null,
+              "nullable": true
             },
             {
               "id": "gstin",
@@ -1135,10 +1429,19 @@
               "required": false,
               "readOnly": false,
               "options": null,
-              "defaultvalue": "",
-              "validation": null,
+              "default": null,
+              "validation": {
+                "min": null,
+                "max": null,
+                "maxLength": 20,
+                "pattern": null
+              },
               "constraints": null,
-              "relation": null
+              "relation": null,
+              "auto": null,
+              "unique": false,
+              "uniqueWith": null,
+              "nullable": true
             },
             {
               "id": "business_state",
@@ -1155,10 +1458,19 @@
               "required": false,
               "readOnly": false,
               "options": null,
-              "defaultvalue": "",
-              "validation": null,
+              "default": null,
+              "validation": {
+                "min": null,
+                "max": null,
+                "maxLength": 10,
+                "pattern": null
+              },
               "constraints": null,
-              "relation": null
+              "relation": null,
+              "auto": null,
+              "unique": false,
+              "uniqueWith": null,
+              "nullable": true
             },
             {
               "id": "default_tax_rate",
@@ -1175,10 +1487,19 @@
               "required": false,
               "readOnly": false,
               "options": null,
-              "defaultvalue": "",
-              "validation": null,
+              "default": null,
+              "validation": {
+                "min": -999.99,
+                "max": 999.99,
+                "maxLength": null,
+                "pattern": null
+              },
               "constraints": null,
-              "relation": null
+              "relation": null,
+              "auto": null,
+              "unique": false,
+              "uniqueWith": null,
+              "nullable": true
             },
             {
               "id": "active",
@@ -1195,7 +1516,7 @@
               "required": false,
               "readOnly": false,
               "options": null,
-              "defaultvalue": "",
+              "default": "1",
               "validation": {
                 "min": -128,
                 "max": 127,
@@ -1203,7 +1524,11 @@
                 "pattern": null
               },
               "constraints": null,
-              "relation": null
+              "relation": null,
+              "auto": null,
+              "unique": false,
+              "uniqueWith": null,
+              "nullable": true
             },
             {
               "id": "created_at",
@@ -1220,10 +1545,14 @@
               "required": false,
               "readOnly": false,
               "options": null,
-              "defaultvalue": "",
+              "default": null,
               "validation": null,
               "constraints": null,
-              "relation": null
+              "relation": null,
+              "auto": null,
+              "unique": false,
+              "uniqueWith": null,
+              "nullable": true
             }
           ],
           "editFields": [
@@ -1242,10 +1571,21 @@
               "required": true,
               "readOnly": false,
               "options": null,
-              "defaultvalue": "",
-              "validation": null,
+              "default": null,
+              "validation": {
+                "min": null,
+                "max": null,
+                "maxLength": 36,
+                "pattern": null
+              },
               "constraints": null,
-              "relation": null
+              "relation": null,
+              "auto": null,
+              "unique": true,
+              "uniqueWith": [
+                "profile_name"
+              ],
+              "nullable": false
             },
             {
               "id": "profile_name",
@@ -1262,10 +1602,21 @@
               "required": true,
               "readOnly": false,
               "options": null,
-              "defaultvalue": "",
-              "validation": null,
+              "default": "Default Tax Profile",
+              "validation": {
+                "min": null,
+                "max": null,
+                "maxLength": 100,
+                "pattern": null
+              },
               "constraints": null,
-              "relation": null
+              "relation": null,
+              "auto": null,
+              "unique": true,
+              "uniqueWith": [
+                "tenant_id"
+              ],
+              "nullable": false
             },
             {
               "id": "tax_system_id",
@@ -1282,7 +1633,7 @@
               "required": false,
               "readOnly": false,
               "options": null,
-              "defaultvalue": "",
+              "default": null,
               "validation": {
                 "min": -2147483648,
                 "max": 2147483647,
@@ -1302,7 +1653,11 @@
                 "searchable": true,
                 "filter": null,
                 "limit": 5
-              }
+              },
+              "auto": null,
+              "unique": false,
+              "uniqueWith": null,
+              "nullable": true
             },
             {
               "id": "gstin",
@@ -1319,10 +1674,19 @@
               "required": false,
               "readOnly": false,
               "options": null,
-              "defaultvalue": "",
-              "validation": null,
+              "default": null,
+              "validation": {
+                "min": null,
+                "max": null,
+                "maxLength": 20,
+                "pattern": null
+              },
               "constraints": null,
-              "relation": null
+              "relation": null,
+              "auto": null,
+              "unique": false,
+              "uniqueWith": null,
+              "nullable": true
             },
             {
               "id": "business_state",
@@ -1339,10 +1703,19 @@
               "required": false,
               "readOnly": false,
               "options": null,
-              "defaultvalue": "",
-              "validation": null,
+              "default": null,
+              "validation": {
+                "min": null,
+                "max": null,
+                "maxLength": 10,
+                "pattern": null
+              },
               "constraints": null,
-              "relation": null
+              "relation": null,
+              "auto": null,
+              "unique": false,
+              "uniqueWith": null,
+              "nullable": true
             },
             {
               "id": "default_tax_rate",
@@ -1359,10 +1732,19 @@
               "required": false,
               "readOnly": false,
               "options": null,
-              "defaultvalue": "",
-              "validation": null,
+              "default": null,
+              "validation": {
+                "min": -999.99,
+                "max": 999.99,
+                "maxLength": null,
+                "pattern": null
+              },
               "constraints": null,
-              "relation": null
+              "relation": null,
+              "auto": null,
+              "unique": false,
+              "uniqueWith": null,
+              "nullable": true
             },
             {
               "id": "active",
@@ -1379,7 +1761,7 @@
               "required": false,
               "readOnly": false,
               "options": null,
-              "defaultvalue": "",
+              "default": "1",
               "validation": {
                 "min": -128,
                 "max": 127,
@@ -1387,7 +1769,11 @@
                 "pattern": null
               },
               "constraints": null,
-              "relation": null
+              "relation": null,
+              "auto": null,
+              "unique": false,
+              "uniqueWith": null,
+              "nullable": true
             },
             {
               "id": "created_at",
@@ -1404,10 +1790,14 @@
               "required": false,
               "readOnly": false,
               "options": null,
-              "defaultvalue": "",
+              "default": null,
               "validation": null,
               "constraints": null,
-              "relation": null
+              "relation": null,
+              "auto": null,
+              "unique": false,
+              "uniqueWith": null,
+              "nullable": true
             }
           ],
           "ui": {
@@ -1444,7 +1834,9 @@
               "created_at",
               "updated_at"
             ]
-          }
+          },
+          "kind": "lines",
+          "parentField": "tax_system_id"
         },
         {
           "id": "tax_systems",
@@ -1452,6 +1844,7 @@
           "hidden": false,
           "table": "tax_systems",
           "label": "tax_systems",
+          "labelSingular": "System",
           "Identifier": "id",
           "description": "",
           "features": {},
@@ -1471,7 +1864,7 @@
               "required": true,
               "readOnly": true,
               "options": null,
-              "defaultvalue": "",
+              "default": null,
               "validation": {
                 "min": -2147483648,
                 "max": 2147483647,
@@ -1479,7 +1872,11 @@
                 "pattern": null
               },
               "constraints": null,
-              "relation": null
+              "relation": null,
+              "auto": "increment",
+              "unique": false,
+              "uniqueWith": null,
+              "nullable": false
             },
             {
               "id": "country_iso",
@@ -1496,10 +1893,21 @@
               "required": true,
               "readOnly": false,
               "options": null,
-              "defaultvalue": "",
-              "validation": null,
+              "default": null,
+              "validation": {
+                "min": null,
+                "max": null,
+                "maxLength": 2,
+                "pattern": null
+              },
               "constraints": null,
-              "relation": null
+              "relation": null,
+              "auto": null,
+              "unique": true,
+              "uniqueWith": [
+                "system_code"
+              ],
+              "nullable": false
             },
             {
               "id": "system_code",
@@ -1516,10 +1924,21 @@
               "required": true,
               "readOnly": false,
               "options": null,
-              "defaultvalue": "",
-              "validation": null,
+              "default": null,
+              "validation": {
+                "min": null,
+                "max": null,
+                "maxLength": 50,
+                "pattern": null
+              },
               "constraints": null,
-              "relation": null
+              "relation": null,
+              "auto": null,
+              "unique": true,
+              "uniqueWith": [
+                "country_iso"
+              ],
+              "nullable": false
             },
             {
               "id": "system_name",
@@ -1536,10 +1955,19 @@
               "required": true,
               "readOnly": false,
               "options": null,
-              "defaultvalue": "",
-              "validation": null,
+              "default": null,
+              "validation": {
+                "min": null,
+                "max": null,
+                "maxLength": 100,
+                "pattern": null
+              },
               "constraints": null,
-              "relation": null
+              "relation": null,
+              "auto": null,
+              "unique": false,
+              "uniqueWith": null,
+              "nullable": false
             },
             {
               "id": "description",
@@ -1556,10 +1984,19 @@
               "required": false,
               "readOnly": false,
               "options": null,
-              "defaultvalue": "",
-              "validation": null,
+              "default": null,
+              "validation": {
+                "min": null,
+                "max": null,
+                "maxLength": 255,
+                "pattern": null
+              },
               "constraints": null,
-              "relation": null
+              "relation": null,
+              "auto": null,
+              "unique": false,
+              "uniqueWith": null,
+              "nullable": true
             },
             {
               "id": "effective_from",
@@ -1576,10 +2013,14 @@
               "required": false,
               "readOnly": false,
               "options": null,
-              "defaultvalue": "",
+              "default": null,
               "validation": null,
               "constraints": null,
-              "relation": null
+              "relation": null,
+              "auto": null,
+              "unique": false,
+              "uniqueWith": null,
+              "nullable": true
             },
             {
               "id": "effective_to",
@@ -1596,10 +2037,14 @@
               "required": false,
               "readOnly": false,
               "options": null,
-              "defaultvalue": "",
+              "default": null,
               "validation": null,
               "constraints": null,
-              "relation": null
+              "relation": null,
+              "auto": null,
+              "unique": false,
+              "uniqueWith": null,
+              "nullable": true
             },
             {
               "id": "created_at",
@@ -1616,10 +2061,14 @@
               "required": false,
               "readOnly": false,
               "options": null,
-              "defaultvalue": "",
+              "default": null,
               "validation": null,
               "constraints": null,
-              "relation": null
+              "relation": null,
+              "auto": null,
+              "unique": false,
+              "uniqueWith": null,
+              "nullable": true
             }
           ],
           "createFields": [
@@ -1638,10 +2087,21 @@
               "required": true,
               "readOnly": false,
               "options": null,
-              "defaultvalue": "",
-              "validation": null,
+              "default": null,
+              "validation": {
+                "min": null,
+                "max": null,
+                "maxLength": 2,
+                "pattern": null
+              },
               "constraints": null,
-              "relation": null
+              "relation": null,
+              "auto": null,
+              "unique": true,
+              "uniqueWith": [
+                "system_code"
+              ],
+              "nullable": false
             },
             {
               "id": "system_code",
@@ -1658,10 +2118,21 @@
               "required": true,
               "readOnly": false,
               "options": null,
-              "defaultvalue": "",
-              "validation": null,
+              "default": null,
+              "validation": {
+                "min": null,
+                "max": null,
+                "maxLength": 50,
+                "pattern": null
+              },
               "constraints": null,
-              "relation": null
+              "relation": null,
+              "auto": null,
+              "unique": true,
+              "uniqueWith": [
+                "country_iso"
+              ],
+              "nullable": false
             },
             {
               "id": "system_name",
@@ -1678,10 +2149,19 @@
               "required": true,
               "readOnly": false,
               "options": null,
-              "defaultvalue": "",
-              "validation": null,
+              "default": null,
+              "validation": {
+                "min": null,
+                "max": null,
+                "maxLength": 100,
+                "pattern": null
+              },
               "constraints": null,
-              "relation": null
+              "relation": null,
+              "auto": null,
+              "unique": false,
+              "uniqueWith": null,
+              "nullable": false
             },
             {
               "id": "description",
@@ -1698,10 +2178,19 @@
               "required": false,
               "readOnly": false,
               "options": null,
-              "defaultvalue": "",
-              "validation": null,
+              "default": null,
+              "validation": {
+                "min": null,
+                "max": null,
+                "maxLength": 255,
+                "pattern": null
+              },
               "constraints": null,
-              "relation": null
+              "relation": null,
+              "auto": null,
+              "unique": false,
+              "uniqueWith": null,
+              "nullable": true
             },
             {
               "id": "effective_from",
@@ -1718,10 +2207,14 @@
               "required": false,
               "readOnly": false,
               "options": null,
-              "defaultvalue": "",
+              "default": null,
               "validation": null,
               "constraints": null,
-              "relation": null
+              "relation": null,
+              "auto": null,
+              "unique": false,
+              "uniqueWith": null,
+              "nullable": true
             },
             {
               "id": "effective_to",
@@ -1738,10 +2231,14 @@
               "required": false,
               "readOnly": false,
               "options": null,
-              "defaultvalue": "",
+              "default": null,
               "validation": null,
               "constraints": null,
-              "relation": null
+              "relation": null,
+              "auto": null,
+              "unique": false,
+              "uniqueWith": null,
+              "nullable": true
             },
             {
               "id": "created_at",
@@ -1758,10 +2255,14 @@
               "required": false,
               "readOnly": false,
               "options": null,
-              "defaultvalue": "",
+              "default": null,
               "validation": null,
               "constraints": null,
-              "relation": null
+              "relation": null,
+              "auto": null,
+              "unique": false,
+              "uniqueWith": null,
+              "nullable": true
             }
           ],
           "editFields": [
@@ -1780,10 +2281,21 @@
               "required": true,
               "readOnly": false,
               "options": null,
-              "defaultvalue": "",
-              "validation": null,
+              "default": null,
+              "validation": {
+                "min": null,
+                "max": null,
+                "maxLength": 2,
+                "pattern": null
+              },
               "constraints": null,
-              "relation": null
+              "relation": null,
+              "auto": null,
+              "unique": true,
+              "uniqueWith": [
+                "system_code"
+              ],
+              "nullable": false
             },
             {
               "id": "system_code",
@@ -1800,10 +2312,21 @@
               "required": true,
               "readOnly": false,
               "options": null,
-              "defaultvalue": "",
-              "validation": null,
+              "default": null,
+              "validation": {
+                "min": null,
+                "max": null,
+                "maxLength": 50,
+                "pattern": null
+              },
               "constraints": null,
-              "relation": null
+              "relation": null,
+              "auto": null,
+              "unique": true,
+              "uniqueWith": [
+                "country_iso"
+              ],
+              "nullable": false
             },
             {
               "id": "system_name",
@@ -1820,10 +2343,19 @@
               "required": true,
               "readOnly": false,
               "options": null,
-              "defaultvalue": "",
-              "validation": null,
+              "default": null,
+              "validation": {
+                "min": null,
+                "max": null,
+                "maxLength": 100,
+                "pattern": null
+              },
               "constraints": null,
-              "relation": null
+              "relation": null,
+              "auto": null,
+              "unique": false,
+              "uniqueWith": null,
+              "nullable": false
             },
             {
               "id": "description",
@@ -1840,10 +2372,19 @@
               "required": false,
               "readOnly": false,
               "options": null,
-              "defaultvalue": "",
-              "validation": null,
+              "default": null,
+              "validation": {
+                "min": null,
+                "max": null,
+                "maxLength": 255,
+                "pattern": null
+              },
               "constraints": null,
-              "relation": null
+              "relation": null,
+              "auto": null,
+              "unique": false,
+              "uniqueWith": null,
+              "nullable": true
             },
             {
               "id": "effective_from",
@@ -1860,10 +2401,14 @@
               "required": false,
               "readOnly": false,
               "options": null,
-              "defaultvalue": "",
+              "default": null,
               "validation": null,
               "constraints": null,
-              "relation": null
+              "relation": null,
+              "auto": null,
+              "unique": false,
+              "uniqueWith": null,
+              "nullable": true
             },
             {
               "id": "effective_to",
@@ -1880,10 +2425,14 @@
               "required": false,
               "readOnly": false,
               "options": null,
-              "defaultvalue": "",
+              "default": null,
               "validation": null,
               "constraints": null,
-              "relation": null
+              "relation": null,
+              "auto": null,
+              "unique": false,
+              "uniqueWith": null,
+              "nullable": true
             },
             {
               "id": "created_at",
@@ -1900,10 +2449,14 @@
               "required": false,
               "readOnly": false,
               "options": null,
-              "defaultvalue": "",
+              "default": null,
               "validation": null,
               "constraints": null,
-              "relation": null
+              "relation": null,
+              "auto": null,
+              "unique": false,
+              "uniqueWith": null,
+              "nullable": true
             }
           ],
           "ui": {
@@ -1959,6 +2512,7 @@
           "hidden": false,
           "table": "hsn_sac_codes",
           "label": "hsn_sac_codes",
+          "labelSingular": "Code",
           "Identifier": "id",
           "description": "",
           "features": {},
@@ -1978,7 +2532,7 @@
               "required": true,
               "readOnly": true,
               "options": null,
-              "defaultvalue": "",
+              "default": null,
               "validation": {
                 "min": -2147483648,
                 "max": 2147483647,
@@ -1986,7 +2540,11 @@
                 "pattern": null
               },
               "constraints": null,
-              "relation": null
+              "relation": null,
+              "auto": "increment",
+              "unique": false,
+              "uniqueWith": null,
+              "nullable": false
             },
             {
               "id": "code",
@@ -2003,10 +2561,21 @@
               "required": true,
               "readOnly": false,
               "options": null,
-              "defaultvalue": "",
-              "validation": null,
+              "default": null,
+              "validation": {
+                "min": null,
+                "max": null,
+                "maxLength": 10,
+                "pattern": null
+              },
               "constraints": null,
-              "relation": null
+              "relation": null,
+              "auto": null,
+              "unique": true,
+              "uniqueWith": [
+                "type"
+              ],
+              "nullable": false
             },
             {
               "id": "type",
@@ -2034,10 +2603,21 @@
                   "Color": null
                 }
               ],
-              "defaultvalue": "",
-              "validation": null,
+              "default": "HSN",
+              "validation": {
+                "min": null,
+                "max": null,
+                "maxLength": 3,
+                "pattern": null
+              },
               "constraints": null,
-              "relation": null
+              "relation": null,
+              "auto": null,
+              "unique": true,
+              "uniqueWith": [
+                "code"
+              ],
+              "nullable": true
             },
             {
               "id": "description",
@@ -2054,10 +2634,19 @@
               "required": false,
               "readOnly": false,
               "options": null,
-              "defaultvalue": "",
-              "validation": null,
+              "default": null,
+              "validation": {
+                "min": null,
+                "max": null,
+                "maxLength": 255,
+                "pattern": null
+              },
               "constraints": null,
-              "relation": null
+              "relation": null,
+              "auto": null,
+              "unique": false,
+              "uniqueWith": null,
+              "nullable": true
             },
             {
               "id": "default_rate",
@@ -2074,10 +2663,19 @@
               "required": false,
               "readOnly": false,
               "options": null,
-              "defaultvalue": "",
-              "validation": null,
+              "default": "0.00",
+              "validation": {
+                "min": -999.99,
+                "max": 999.99,
+                "maxLength": null,
+                "pattern": null
+              },
               "constraints": null,
-              "relation": null
+              "relation": null,
+              "auto": null,
+              "unique": false,
+              "uniqueWith": null,
+              "nullable": true
             },
             {
               "id": "cgst_rate",
@@ -2094,10 +2692,19 @@
               "required": false,
               "readOnly": false,
               "options": null,
-              "defaultvalue": "",
-              "validation": null,
+              "default": "0.00",
+              "validation": {
+                "min": -999.99,
+                "max": 999.99,
+                "maxLength": null,
+                "pattern": null
+              },
               "constraints": null,
-              "relation": null
+              "relation": null,
+              "auto": null,
+              "unique": false,
+              "uniqueWith": null,
+              "nullable": true
             },
             {
               "id": "sgst_rate",
@@ -2114,10 +2721,19 @@
               "required": false,
               "readOnly": false,
               "options": null,
-              "defaultvalue": "",
-              "validation": null,
+              "default": "0.00",
+              "validation": {
+                "min": -999.99,
+                "max": 999.99,
+                "maxLength": null,
+                "pattern": null
+              },
               "constraints": null,
-              "relation": null
+              "relation": null,
+              "auto": null,
+              "unique": false,
+              "uniqueWith": null,
+              "nullable": true
             },
             {
               "id": "igst_rate",
@@ -2134,10 +2750,19 @@
               "required": false,
               "readOnly": false,
               "options": null,
-              "defaultvalue": "",
-              "validation": null,
+              "default": "0.00",
+              "validation": {
+                "min": -999.99,
+                "max": 999.99,
+                "maxLength": null,
+                "pattern": null
+              },
               "constraints": null,
-              "relation": null
+              "relation": null,
+              "auto": null,
+              "unique": false,
+              "uniqueWith": null,
+              "nullable": true
             },
             {
               "id": "effective_from",
@@ -2154,10 +2779,14 @@
               "required": false,
               "readOnly": false,
               "options": null,
-              "defaultvalue": "",
+              "default": null,
               "validation": null,
               "constraints": null,
-              "relation": null
+              "relation": null,
+              "auto": null,
+              "unique": false,
+              "uniqueWith": null,
+              "nullable": true
             },
             {
               "id": "effective_to",
@@ -2174,10 +2803,14 @@
               "required": false,
               "readOnly": false,
               "options": null,
-              "defaultvalue": "",
+              "default": null,
               "validation": null,
               "constraints": null,
-              "relation": null
+              "relation": null,
+              "auto": null,
+              "unique": false,
+              "uniqueWith": null,
+              "nullable": true
             },
             {
               "id": "metadata",
@@ -2194,10 +2827,19 @@
               "required": false,
               "readOnly": false,
               "options": null,
-              "defaultvalue": "",
-              "validation": null,
+              "default": null,
+              "validation": {
+                "min": null,
+                "max": null,
+                "maxLength": -1,
+                "pattern": null
+              },
               "constraints": null,
-              "relation": null
+              "relation": null,
+              "auto": null,
+              "unique": false,
+              "uniqueWith": null,
+              "nullable": true
             }
           ],
           "createFields": [
@@ -2216,10 +2858,21 @@
               "required": true,
               "readOnly": false,
               "options": null,
-              "defaultvalue": "",
-              "validation": null,
+              "default": null,
+              "validation": {
+                "min": null,
+                "max": null,
+                "maxLength": 10,
+                "pattern": null
+              },
               "constraints": null,
-              "relation": null
+              "relation": null,
+              "auto": null,
+              "unique": true,
+              "uniqueWith": [
+                "type"
+              ],
+              "nullable": false
             },
             {
               "id": "type",
@@ -2247,10 +2900,21 @@
                   "Color": null
                 }
               ],
-              "defaultvalue": "",
-              "validation": null,
+              "default": "HSN",
+              "validation": {
+                "min": null,
+                "max": null,
+                "maxLength": 3,
+                "pattern": null
+              },
               "constraints": null,
-              "relation": null
+              "relation": null,
+              "auto": null,
+              "unique": true,
+              "uniqueWith": [
+                "code"
+              ],
+              "nullable": true
             },
             {
               "id": "description",
@@ -2267,10 +2931,19 @@
               "required": false,
               "readOnly": false,
               "options": null,
-              "defaultvalue": "",
-              "validation": null,
+              "default": null,
+              "validation": {
+                "min": null,
+                "max": null,
+                "maxLength": 255,
+                "pattern": null
+              },
               "constraints": null,
-              "relation": null
+              "relation": null,
+              "auto": null,
+              "unique": false,
+              "uniqueWith": null,
+              "nullable": true
             },
             {
               "id": "default_rate",
@@ -2287,10 +2960,19 @@
               "required": false,
               "readOnly": false,
               "options": null,
-              "defaultvalue": "",
-              "validation": null,
+              "default": "0.00",
+              "validation": {
+                "min": -999.99,
+                "max": 999.99,
+                "maxLength": null,
+                "pattern": null
+              },
               "constraints": null,
-              "relation": null
+              "relation": null,
+              "auto": null,
+              "unique": false,
+              "uniqueWith": null,
+              "nullable": true
             },
             {
               "id": "cgst_rate",
@@ -2307,10 +2989,19 @@
               "required": false,
               "readOnly": false,
               "options": null,
-              "defaultvalue": "",
-              "validation": null,
+              "default": "0.00",
+              "validation": {
+                "min": -999.99,
+                "max": 999.99,
+                "maxLength": null,
+                "pattern": null
+              },
               "constraints": null,
-              "relation": null
+              "relation": null,
+              "auto": null,
+              "unique": false,
+              "uniqueWith": null,
+              "nullable": true
             },
             {
               "id": "sgst_rate",
@@ -2327,10 +3018,19 @@
               "required": false,
               "readOnly": false,
               "options": null,
-              "defaultvalue": "",
-              "validation": null,
+              "default": "0.00",
+              "validation": {
+                "min": -999.99,
+                "max": 999.99,
+                "maxLength": null,
+                "pattern": null
+              },
               "constraints": null,
-              "relation": null
+              "relation": null,
+              "auto": null,
+              "unique": false,
+              "uniqueWith": null,
+              "nullable": true
             },
             {
               "id": "igst_rate",
@@ -2347,10 +3047,19 @@
               "required": false,
               "readOnly": false,
               "options": null,
-              "defaultvalue": "",
-              "validation": null,
+              "default": "0.00",
+              "validation": {
+                "min": -999.99,
+                "max": 999.99,
+                "maxLength": null,
+                "pattern": null
+              },
               "constraints": null,
-              "relation": null
+              "relation": null,
+              "auto": null,
+              "unique": false,
+              "uniqueWith": null,
+              "nullable": true
             },
             {
               "id": "effective_from",
@@ -2367,10 +3076,14 @@
               "required": false,
               "readOnly": false,
               "options": null,
-              "defaultvalue": "",
+              "default": null,
               "validation": null,
               "constraints": null,
-              "relation": null
+              "relation": null,
+              "auto": null,
+              "unique": false,
+              "uniqueWith": null,
+              "nullable": true
             },
             {
               "id": "effective_to",
@@ -2387,10 +3100,14 @@
               "required": false,
               "readOnly": false,
               "options": null,
-              "defaultvalue": "",
+              "default": null,
               "validation": null,
               "constraints": null,
-              "relation": null
+              "relation": null,
+              "auto": null,
+              "unique": false,
+              "uniqueWith": null,
+              "nullable": true
             },
             {
               "id": "metadata",
@@ -2407,10 +3124,19 @@
               "required": false,
               "readOnly": false,
               "options": null,
-              "defaultvalue": "",
-              "validation": null,
+              "default": null,
+              "validation": {
+                "min": null,
+                "max": null,
+                "maxLength": -1,
+                "pattern": null
+              },
               "constraints": null,
-              "relation": null
+              "relation": null,
+              "auto": null,
+              "unique": false,
+              "uniqueWith": null,
+              "nullable": true
             }
           ],
           "editFields": [
@@ -2429,10 +3155,21 @@
               "required": true,
               "readOnly": false,
               "options": null,
-              "defaultvalue": "",
-              "validation": null,
+              "default": null,
+              "validation": {
+                "min": null,
+                "max": null,
+                "maxLength": 10,
+                "pattern": null
+              },
               "constraints": null,
-              "relation": null
+              "relation": null,
+              "auto": null,
+              "unique": true,
+              "uniqueWith": [
+                "type"
+              ],
+              "nullable": false
             },
             {
               "id": "type",
@@ -2460,10 +3197,21 @@
                   "Color": null
                 }
               ],
-              "defaultvalue": "",
-              "validation": null,
+              "default": "HSN",
+              "validation": {
+                "min": null,
+                "max": null,
+                "maxLength": 3,
+                "pattern": null
+              },
               "constraints": null,
-              "relation": null
+              "relation": null,
+              "auto": null,
+              "unique": true,
+              "uniqueWith": [
+                "code"
+              ],
+              "nullable": true
             },
             {
               "id": "description",
@@ -2480,10 +3228,19 @@
               "required": false,
               "readOnly": false,
               "options": null,
-              "defaultvalue": "",
-              "validation": null,
+              "default": null,
+              "validation": {
+                "min": null,
+                "max": null,
+                "maxLength": 255,
+                "pattern": null
+              },
               "constraints": null,
-              "relation": null
+              "relation": null,
+              "auto": null,
+              "unique": false,
+              "uniqueWith": null,
+              "nullable": true
             },
             {
               "id": "default_rate",
@@ -2500,10 +3257,19 @@
               "required": false,
               "readOnly": false,
               "options": null,
-              "defaultvalue": "",
-              "validation": null,
+              "default": "0.00",
+              "validation": {
+                "min": -999.99,
+                "max": 999.99,
+                "maxLength": null,
+                "pattern": null
+              },
               "constraints": null,
-              "relation": null
+              "relation": null,
+              "auto": null,
+              "unique": false,
+              "uniqueWith": null,
+              "nullable": true
             },
             {
               "id": "cgst_rate",
@@ -2520,10 +3286,19 @@
               "required": false,
               "readOnly": false,
               "options": null,
-              "defaultvalue": "",
-              "validation": null,
+              "default": "0.00",
+              "validation": {
+                "min": -999.99,
+                "max": 999.99,
+                "maxLength": null,
+                "pattern": null
+              },
               "constraints": null,
-              "relation": null
+              "relation": null,
+              "auto": null,
+              "unique": false,
+              "uniqueWith": null,
+              "nullable": true
             },
             {
               "id": "sgst_rate",
@@ -2540,10 +3315,19 @@
               "required": false,
               "readOnly": false,
               "options": null,
-              "defaultvalue": "",
-              "validation": null,
+              "default": "0.00",
+              "validation": {
+                "min": -999.99,
+                "max": 999.99,
+                "maxLength": null,
+                "pattern": null
+              },
               "constraints": null,
-              "relation": null
+              "relation": null,
+              "auto": null,
+              "unique": false,
+              "uniqueWith": null,
+              "nullable": true
             },
             {
               "id": "igst_rate",
@@ -2560,10 +3344,19 @@
               "required": false,
               "readOnly": false,
               "options": null,
-              "defaultvalue": "",
-              "validation": null,
+              "default": "0.00",
+              "validation": {
+                "min": -999.99,
+                "max": 999.99,
+                "maxLength": null,
+                "pattern": null
+              },
               "constraints": null,
-              "relation": null
+              "relation": null,
+              "auto": null,
+              "unique": false,
+              "uniqueWith": null,
+              "nullable": true
             },
             {
               "id": "effective_from",
@@ -2580,10 +3373,14 @@
               "required": false,
               "readOnly": false,
               "options": null,
-              "defaultvalue": "",
+              "default": null,
               "validation": null,
               "constraints": null,
-              "relation": null
+              "relation": null,
+              "auto": null,
+              "unique": false,
+              "uniqueWith": null,
+              "nullable": true
             },
             {
               "id": "effective_to",
@@ -2600,10 +3397,14 @@
               "required": false,
               "readOnly": false,
               "options": null,
-              "defaultvalue": "",
+              "default": null,
               "validation": null,
               "constraints": null,
-              "relation": null
+              "relation": null,
+              "auto": null,
+              "unique": false,
+              "uniqueWith": null,
+              "nullable": true
             },
             {
               "id": "metadata",
@@ -2620,10 +3421,19 @@
               "required": false,
               "readOnly": false,
               "options": null,
-              "defaultvalue": "",
-              "validation": null,
+              "default": null,
+              "validation": {
+                "min": null,
+                "max": null,
+                "maxLength": -1,
+                "pattern": null
+              },
               "constraints": null,
-              "relation": null
+              "relation": null,
+              "auto": null,
+              "unique": false,
+              "uniqueWith": null,
+              "nullable": true
             }
           ],
           "ui": {
@@ -2691,6 +3501,17 @@
         "hidden": false
       },
       {
+        "id": "summary-breakdown-hsn-sac-codes-type",
+        "type": "breakdown",
+        "entity": "hsn_sac_codes",
+        "field": "type",
+        "label": "hsn_sac_codes by type",
+        "icon": "layout-grid",
+        "color": "amber",
+        "order": 2,
+        "hidden": false
+      },
+      {
         "id": "summary-count-tax-jurisdictions",
         "type": "count",
         "entity": "tax_jurisdictions",
@@ -2709,6 +3530,17 @@
         "icon": "layout-grid",
         "color": "purple",
         "order": 3,
+        "hidden": false
+      },
+      {
+        "id": "summary-breakdown-tax-jurisdictions-id",
+        "type": "breakdown",
+        "entity": "tax_jurisdictions",
+        "field": "id",
+        "label": "tax_jurisdictions by id",
+        "icon": "layout-grid",
+        "color": "orange",
+        "order": 5,
         "hidden": false
       },
       {
@@ -2733,6 +3565,17 @@
         "hidden": false
       },
       {
+        "id": "summary-breakdown-tax-profiles-id",
+        "type": "breakdown",
+        "entity": "tax_profiles",
+        "field": "id",
+        "label": "tax_profiles by id",
+        "icon": "layout-grid",
+        "color": "red",
+        "order": 8,
+        "hidden": false
+      },
+      {
         "id": "summary-count-tax-systems",
         "type": "count",
         "entity": "tax_systems",
@@ -2752,42 +3595,20 @@
         "color": "pink",
         "order": 7,
         "hidden": false
+      },
+      {
+        "id": "summary-breakdown-tax-systems-id",
+        "type": "breakdown",
+        "entity": "tax_systems",
+        "field": "id",
+        "label": "tax_systems by id",
+        "icon": "layout-grid",
+        "color": "amber",
+        "order": 11,
+        "hidden": false
       }
     ]
   },
   "board": [],
-  "calendar": [
-    {
-      "id": "calendar-hsn-sac-codes",
-      "entity": "hsn_sac_codes",
-      "titleField": "id",
-      "startField": "effective_from",
-      "order": 0,
-      "hidden": false
-    },
-    {
-      "id": "calendar-tax-jurisdictions",
-      "entity": "tax_jurisdictions",
-      "titleField": "tax_region_name",
-      "startField": "effective_from",
-      "order": 1,
-      "hidden": false
-    },
-    {
-      "id": "calendar-tax-profiles",
-      "entity": "tax_profiles",
-      "titleField": "profile_name",
-      "startField": "created_at",
-      "order": 2,
-      "hidden": false
-    },
-    {
-      "id": "calendar-tax-systems",
-      "entity": "tax_systems",
-      "titleField": "system_name",
-      "startField": "effective_from",
-      "order": 3,
-      "hidden": false
-    }
-  ]
+  "calendar": []
 }
