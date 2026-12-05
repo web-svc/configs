@@ -118,9 +118,10 @@
                 "table": "tax_systems",
                 "valueField": "id",
                 "labelFields": [
-                  "country_iso"
+                  "system_name",
+                  "system_code"
                 ],
-                "labelTemplate": "{country_iso}",
+                "labelTemplate": "{system_name} ({system_code})",
                 "searchable": true,
                 "filter": null,
                 "limit": 5
@@ -362,9 +363,10 @@
                 "table": "tax_systems",
                 "valueField": "id",
                 "labelFields": [
-                  "country_iso"
+                  "system_name",
+                  "system_code"
                 ],
-                "labelTemplate": "{country_iso}",
+                "labelTemplate": "{system_name} ({system_code})",
                 "searchable": true,
                 "filter": null,
                 "limit": 5
@@ -606,9 +608,10 @@
                 "table": "tax_systems",
                 "valueField": "id",
                 "labelFields": [
-                  "country_iso"
+                  "system_name",
+                  "system_code"
                 ],
-                "labelTemplate": "{country_iso}",
+                "labelTemplate": "{system_name} ({system_code})",
                 "searchable": true,
                 "filter": null,
                 "limit": 5
@@ -884,7 +887,7 @@
               "label": "Profile Name",
               "placeholder": "",
               "help": null,
-              "type": "file",
+              "type": "text",
               "format": null,
               "width": null,
               "align": null,
@@ -924,9 +927,10 @@
                 "table": "tax_systems",
                 "valueField": "id",
                 "labelFields": [
-                  "country_iso"
+                  "system_name",
+                  "system_code"
                 ],
-                "labelTemplate": "{country_iso}",
+                "labelTemplate": "{system_name} ({system_code})",
                 "searchable": true,
                 "filter": null,
                 "limit": 5
@@ -1067,7 +1071,7 @@
               "label": "Profile Name",
               "placeholder": "",
               "help": null,
-              "type": "file",
+              "type": "text",
               "format": null,
               "width": null,
               "align": null,
@@ -1107,9 +1111,10 @@
                 "table": "tax_systems",
                 "valueField": "id",
                 "labelFields": [
-                  "country_iso"
+                  "system_name",
+                  "system_code"
                 ],
-                "labelTemplate": "{country_iso}",
+                "labelTemplate": "{system_name} ({system_code})",
                 "searchable": true,
                 "filter": null,
                 "limit": 5
@@ -1250,7 +1255,7 @@
               "label": "Profile Name",
               "placeholder": "",
               "help": null,
-              "type": "file",
+              "type": "text",
               "format": null,
               "width": null,
               "align": null,
@@ -1290,9 +1295,10 @@
                 "table": "tax_systems",
                 "valueField": "id",
                 "labelFields": [
-                  "country_iso"
+                  "system_name",
+                  "system_code"
                 ],
-                "labelTemplate": "{country_iso}",
+                "labelTemplate": "{system_name} ({system_code})",
                 "searchable": true,
                 "filter": null,
                 "limit": 5
@@ -2685,6 +2691,17 @@
         "hidden": false
       },
       {
+        "id": "summary-breakdown-hsn-sac-codes-type",
+        "type": "breakdown",
+        "entity": "hsn_sac_codes",
+        "field": "type",
+        "label": "hsn_sac_codes by type",
+        "icon": "layout-grid",
+        "color": "amber",
+        "order": 2,
+        "hidden": false
+      },
+      {
         "id": "summary-count-tax-jurisdictions",
         "type": "count",
         "entity": "tax_jurisdictions",
@@ -2703,6 +2720,17 @@
         "icon": "layout-grid",
         "color": "purple",
         "order": 3,
+        "hidden": false
+      },
+      {
+        "id": "summary-breakdown-tax-jurisdictions-id",
+        "type": "breakdown",
+        "entity": "tax_jurisdictions",
+        "field": "id",
+        "label": "tax_jurisdictions by id",
+        "icon": "layout-grid",
+        "color": "orange",
+        "order": 5,
         "hidden": false
       },
       {
@@ -2727,6 +2755,17 @@
         "hidden": false
       },
       {
+        "id": "summary-breakdown-tax-profiles-id",
+        "type": "breakdown",
+        "entity": "tax_profiles",
+        "field": "id",
+        "label": "tax_profiles by id",
+        "icon": "layout-grid",
+        "color": "red",
+        "order": 8,
+        "hidden": false
+      },
+      {
         "id": "summary-count-tax-systems",
         "type": "count",
         "entity": "tax_systems",
@@ -2745,6 +2784,17 @@
         "icon": "layout-grid",
         "color": "pink",
         "order": 7,
+        "hidden": false
+      },
+      {
+        "id": "summary-breakdown-tax-systems-id",
+        "type": "breakdown",
+        "entity": "tax_systems",
+        "field": "id",
+        "label": "tax_systems by id",
+        "icon": "layout-grid",
+        "color": "amber",
+        "order": 11,
         "hidden": false
       }
     ]
