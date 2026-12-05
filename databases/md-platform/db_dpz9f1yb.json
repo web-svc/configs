@@ -210,15 +210,7 @@
               "auto": null,
               "unique": false,
               "uniqueWith": null,
-              "nullable": true,
-              "input": {
-                "showWhen": {
-                  "field": "jurisdiction_type",
-                  "in": [
-                    "STATE"
-                  ]
-                }
-              }
+              "nullable": true
             },
             {
               "id": "jurisdiction_type",
@@ -238,8 +230,7 @@
                 {
                   "Label": "STATE",
                   "Value": "STATE",
-                  "Color": null,
-                  "color": "green"
+                  "Color": null
                 },
                 {
                   "Label": "PROVINCE",
@@ -529,15 +520,7 @@
               "auto": null,
               "unique": false,
               "uniqueWith": null,
-              "nullable": true,
-              "input": {
-                "showWhen": {
-                  "field": "jurisdiction_type",
-                  "in": [
-                    "STATE"
-                  ]
-                }
-              }
+              "nullable": true
             },
             {
               "id": "jurisdiction_type",
@@ -557,8 +540,7 @@
                 {
                   "Label": "STATE",
                   "Value": "STATE",
-                  "Color": null,
-                  "color": "green"
+                  "Color": null
                 },
                 {
                   "Label": "PROVINCE",
@@ -848,15 +830,7 @@
               "auto": null,
               "unique": false,
               "uniqueWith": null,
-              "nullable": true,
-              "input": {
-                "showWhen": {
-                  "field": "jurisdiction_type",
-                  "in": [
-                    "STATE"
-                  ]
-                }
-              }
+              "nullable": true
             },
             {
               "id": "jurisdiction_type",
@@ -876,8 +850,7 @@
                 {
                   "Label": "STATE",
                   "Value": "STATE",
-                  "Color": null,
-                  "color": "green"
+                  "Color": null
                 },
                 {
                   "Label": "PROVINCE",
@@ -1048,32 +1021,10 @@
               "effective_to",
               "created_at",
               "updated_at"
-            ],
-            "views": [
-              {
-                "id": "states",
-                "label": "States",
-                "filter": {
-                  "jurisdiction_type": "STATE"
-                }
-              }
             ]
           },
           "kind": "lines",
-          "parentField": "tax_system_id",
-          "emptyText": "No regions yet \u2014 add the first one.",
-          "detail": {
-            "sections": [
-              {
-                "id": "region",
-                "label": "Region",
-                "fields": [
-                  "tax_region_code",
-                  "tax_region_name"
-                ]
-              }
-            ]
-          }
+          "parentField": "tax_system_id"
         },
         {
           "id": "tax_profiles",
@@ -2540,20 +2491,6 @@
               "created_at",
               "updated_at"
             ]
-          },
-          "detail": {
-            "related": [
-              {
-                "entity": "tax_jurisdictions",
-                "via": "tax_system_id",
-                "label": "Tax jurisdictions"
-              },
-              {
-                "entity": "tax_profiles",
-                "via": "tax_system_id",
-                "label": "Tax profiles"
-              }
-            ]
           }
         }
       ]
@@ -2825,10 +2762,7 @@
               "auto": null,
               "unique": false,
               "uniqueWith": null,
-              "nullable": true,
-              "input": {
-                "calculated": "cgst_rate \u002B sgst_rate"
-              }
+              "nullable": true
             },
             {
               "id": "effective_from",
@@ -3125,10 +3059,7 @@
               "auto": null,
               "unique": false,
               "uniqueWith": null,
-              "nullable": true,
-              "input": {
-                "calculated": "cgst_rate \u002B sgst_rate"
-              }
+              "nullable": true
             },
             {
               "id": "effective_from",
@@ -3425,10 +3356,7 @@
               "auto": null,
               "unique": false,
               "uniqueWith": null,
-              "nullable": true,
-              "input": {
-                "calculated": "cgst_rate \u002B sgst_rate"
-              }
+              "nullable": true
             },
             {
               "id": "effective_from",
@@ -3682,41 +3610,5 @@
     ]
   },
   "board": [],
-  "calendar": [],
-  "views": [
-    {
-      "id": "summary",
-      "order": 0
-    },
-    {
-      "id": "activity",
-      "order": 1,
-      "label": "Latest"
-    },
-    {
-      "id": "board",
-      "order": 2
-    },
-    {
-      "id": "calendar",
-      "order": 3
-    }
-  ],
-  "ui": {
-    "footer": "Tax systems \u00B7 Acme test team"
-  },
-  "personas": [
-    {
-      "id": "viewer",
-      "label": "Viewer",
-      "roles": [
-        "Editor"
-      ],
-      "menu": {
-        "hidden": [
-          "hsn_sac_codes"
-        ]
-      }
-    }
-  ]
+  "calendar": []
 }
