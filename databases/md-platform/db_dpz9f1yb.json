@@ -1024,7 +1024,8 @@
             ]
           },
           "kind": "lines",
-          "parentField": "tax_system_id"
+          "parentField": "tax_system_id",
+          "titleField": "tax_region_name"
         },
         {
           "id": "tax_profiles",
@@ -1836,7 +1837,8 @@
             ]
           },
           "kind": "lines",
-          "parentField": "tax_system_id"
+          "parentField": "tax_system_id",
+          "titleField": "profile_name"
         },
         {
           "id": "tax_systems",
@@ -2491,7 +2493,8 @@
               "created_at",
               "updated_at"
             ]
-          }
+          },
+          "titleField": "system_name"
         }
       ]
     },
@@ -3472,7 +3475,8 @@
               "effective_to",
               "metadata"
             ]
-          }
+          },
+          "titleField": "code"
         }
       ]
     }
@@ -3533,17 +3537,6 @@
         "hidden": false
       },
       {
-        "id": "summary-breakdown-tax-jurisdictions-id",
-        "type": "breakdown",
-        "entity": "tax_jurisdictions",
-        "field": "id",
-        "label": "tax_jurisdictions by id",
-        "icon": "layout-grid",
-        "color": "orange",
-        "order": 5,
-        "hidden": false
-      },
-      {
         "id": "summary-count-tax-profiles",
         "type": "count",
         "entity": "tax_profiles",
@@ -3594,17 +3587,6 @@
         "icon": "layout-grid",
         "color": "pink",
         "order": 7,
-        "hidden": false
-      },
-      {
-        "id": "summary-breakdown-tax-systems-id",
-        "type": "breakdown",
-        "entity": "tax_systems",
-        "field": "id",
-        "label": "tax_systems by id",
-        "icon": "layout-grid",
-        "color": "amber",
-        "order": 11,
         "hidden": false
       }
     ]
