@@ -1,0 +1,1795 @@
+{
+  "schemaVersion": 2,
+  "apiBaseUrl": "http://localhost:5291/api/v1/md-platform/db_g58n7kk9/crud",
+  "title": "db_g58n7kk9",
+  "description": "Auto-generated config for db_g58n7kk9",
+  "groups": [
+    {
+      "id": "clients",
+      "order": 0,
+      "hidden": false,
+      "name": "Clients",
+      "description": "",
+      "ui": {
+        "icon": "layout-grid",
+        "color": "blue"
+      },
+      "entities": [
+        {
+          "id": "clients",
+          "order": 0,
+          "hidden": false,
+          "table": "clients",
+          "label": "clients",
+          "labelSingular": "Client",
+          "Identifier": "id",
+          "description": "",
+          "features": {},
+          "displayFields": [
+            {
+              "id": "id",
+              "order": 0,
+              "hidden": false,
+              "name": "id",
+              "label": "Id",
+              "placeholder": "",
+              "help": null,
+              "type": "number",
+              "format": null,
+              "width": null,
+              "align": null,
+              "required": true,
+              "readOnly": true,
+              "options": null,
+              "default": null,
+              "validation": {
+                "min": -2147483648,
+                "max": 2147483647,
+                "maxLength": null,
+                "pattern": null
+              },
+              "constraints": null,
+              "relation": null,
+              "auto": "increment",
+              "unique": false,
+              "uniqueWith": null,
+              "nullable": false
+            },
+            {
+              "id": "client_name",
+              "order": 1,
+              "hidden": false,
+              "name": "client_name",
+              "label": "Client Name",
+              "placeholder": "",
+              "help": null,
+              "type": "text",
+              "format": null,
+              "width": null,
+              "align": null,
+              "required": true,
+              "readOnly": false,
+              "options": null,
+              "default": null,
+              "validation": {
+                "min": null,
+                "max": null,
+                "maxLength": 100,
+                "pattern": null
+              },
+              "constraints": null,
+              "relation": null,
+              "auto": null,
+              "unique": false,
+              "uniqueWith": null,
+              "nullable": false
+            }
+          ],
+          "createFields": [
+            {
+              "id": "client_name",
+              "order": 0,
+              "hidden": false,
+              "name": "client_name",
+              "label": "Client Name",
+              "placeholder": "",
+              "help": null,
+              "type": "text",
+              "format": null,
+              "width": null,
+              "align": null,
+              "required": true,
+              "readOnly": false,
+              "options": null,
+              "default": null,
+              "validation": {
+                "min": null,
+                "max": null,
+                "maxLength": 100,
+                "pattern": null
+              },
+              "constraints": null,
+              "relation": null,
+              "auto": null,
+              "unique": false,
+              "uniqueWith": null,
+              "nullable": false
+            }
+          ],
+          "editFields": [
+            {
+              "id": "client_name",
+              "order": 0,
+              "hidden": false,
+              "name": "client_name",
+              "label": "Client Name",
+              "placeholder": "",
+              "help": null,
+              "type": "text",
+              "format": null,
+              "width": null,
+              "align": null,
+              "required": true,
+              "readOnly": false,
+              "options": null,
+              "default": null,
+              "validation": {
+                "min": null,
+                "max": null,
+                "maxLength": 100,
+                "pattern": null
+              },
+              "constraints": null,
+              "relation": null,
+              "auto": null,
+              "unique": false,
+              "uniqueWith": null,
+              "nullable": false
+            }
+          ],
+          "ui": {
+            "icon": "layout-grid",
+            "color": "blue"
+          },
+          "list": {
+            "pageSize": 20,
+            "defaultSort": {
+              "field": "id",
+              "direction": "asc"
+            },
+            "searchFields": [
+              "id",
+              "client_name"
+            ],
+            "filterFields": [
+              "id",
+              "client_name"
+            ]
+          },
+          "titleField": "client_name"
+        },
+        {
+          "id": "invoices",
+          "order": 1,
+          "hidden": false,
+          "table": "invoices",
+          "label": "invoices",
+          "labelSingular": "Invoice",
+          "Identifier": "id",
+          "description": "",
+          "features": {},
+          "displayFields": [
+            {
+              "id": "id",
+              "order": 0,
+              "hidden": false,
+              "name": "id",
+              "label": "Id",
+              "placeholder": "",
+              "help": null,
+              "type": "number",
+              "format": null,
+              "width": null,
+              "align": null,
+              "required": true,
+              "readOnly": true,
+              "options": null,
+              "default": null,
+              "validation": {
+                "min": -2147483648,
+                "max": 2147483647,
+                "maxLength": null,
+                "pattern": null
+              },
+              "constraints": null,
+              "relation": null,
+              "auto": "increment",
+              "unique": false,
+              "uniqueWith": null,
+              "nullable": false
+            },
+            {
+              "id": "invoice_number",
+              "order": 1,
+              "hidden": false,
+              "name": "invoice_number",
+              "label": "Invoice Number",
+              "placeholder": "",
+              "help": null,
+              "type": "text",
+              "format": null,
+              "width": null,
+              "align": null,
+              "required": true,
+              "readOnly": false,
+              "options": null,
+              "default": null,
+              "validation": {
+                "min": null,
+                "max": null,
+                "maxLength": 50,
+                "pattern": null
+              },
+              "constraints": null,
+              "relation": null,
+              "auto": null,
+              "unique": false,
+              "uniqueWith": null,
+              "nullable": false
+            },
+            {
+              "id": "client_id",
+              "order": 2,
+              "hidden": false,
+              "name": "client_id",
+              "label": "Client Id",
+              "placeholder": "",
+              "help": null,
+              "type": "relation",
+              "format": null,
+              "width": null,
+              "align": null,
+              "required": true,
+              "readOnly": false,
+              "options": null,
+              "default": null,
+              "validation": {
+                "min": -2147483648,
+                "max": 2147483647,
+                "maxLength": null,
+                "pattern": null
+              },
+              "constraints": null,
+              "relation": {
+                "datasource": null,
+                "table": "clients",
+                "valueField": "id",
+                "labelFields": [
+                  "client_name"
+                ],
+                "labelTemplate": "{client_name}",
+                "searchable": true,
+                "filter": null,
+                "limit": 5
+              },
+              "auto": null,
+              "unique": false,
+              "uniqueWith": null,
+              "nullable": false
+            }
+          ],
+          "createFields": [
+            {
+              "id": "invoice_number",
+              "order": 0,
+              "hidden": false,
+              "name": "invoice_number",
+              "label": "Invoice Number",
+              "placeholder": "",
+              "help": null,
+              "type": "text",
+              "format": null,
+              "width": null,
+              "align": null,
+              "required": true,
+              "readOnly": false,
+              "options": null,
+              "default": null,
+              "validation": {
+                "min": null,
+                "max": null,
+                "maxLength": 50,
+                "pattern": null
+              },
+              "constraints": null,
+              "relation": null,
+              "auto": null,
+              "unique": false,
+              "uniqueWith": null,
+              "nullable": false
+            },
+            {
+              "id": "client_id",
+              "order": 1,
+              "hidden": false,
+              "name": "client_id",
+              "label": "Client Id",
+              "placeholder": "",
+              "help": null,
+              "type": "relation",
+              "format": null,
+              "width": null,
+              "align": null,
+              "required": true,
+              "readOnly": false,
+              "options": null,
+              "default": null,
+              "validation": {
+                "min": -2147483648,
+                "max": 2147483647,
+                "maxLength": null,
+                "pattern": null
+              },
+              "constraints": null,
+              "relation": {
+                "datasource": null,
+                "table": "clients",
+                "valueField": "id",
+                "labelFields": [
+                  "client_name"
+                ],
+                "labelTemplate": "{client_name}",
+                "searchable": true,
+                "filter": null,
+                "limit": 5
+              },
+              "auto": null,
+              "unique": false,
+              "uniqueWith": null,
+              "nullable": false
+            }
+          ],
+          "editFields": [
+            {
+              "id": "invoice_number",
+              "order": 0,
+              "hidden": false,
+              "name": "invoice_number",
+              "label": "Invoice Number",
+              "placeholder": "",
+              "help": null,
+              "type": "text",
+              "format": null,
+              "width": null,
+              "align": null,
+              "required": true,
+              "readOnly": false,
+              "options": null,
+              "default": null,
+              "validation": {
+                "min": null,
+                "max": null,
+                "maxLength": 50,
+                "pattern": null
+              },
+              "constraints": null,
+              "relation": null,
+              "auto": null,
+              "unique": false,
+              "uniqueWith": null,
+              "nullable": false
+            },
+            {
+              "id": "client_id",
+              "order": 1,
+              "hidden": false,
+              "name": "client_id",
+              "label": "Client Id",
+              "placeholder": "",
+              "help": null,
+              "type": "relation",
+              "format": null,
+              "width": null,
+              "align": null,
+              "required": true,
+              "readOnly": false,
+              "options": null,
+              "default": null,
+              "validation": {
+                "min": -2147483648,
+                "max": 2147483647,
+                "maxLength": null,
+                "pattern": null
+              },
+              "constraints": null,
+              "relation": {
+                "datasource": null,
+                "table": "clients",
+                "valueField": "id",
+                "labelFields": [
+                  "client_name"
+                ],
+                "labelTemplate": "{client_name}",
+                "searchable": true,
+                "filter": null,
+                "limit": 5
+              },
+              "auto": null,
+              "unique": false,
+              "uniqueWith": null,
+              "nullable": false
+            }
+          ],
+          "ui": {
+            "icon": "layout-grid",
+            "color": "green"
+          },
+          "list": {
+            "pageSize": 20,
+            "defaultSort": {
+              "field": "id",
+              "direction": "asc"
+            },
+            "searchFields": [
+              "id",
+              "invoice_number",
+              "client_id"
+            ],
+            "filterFields": [
+              "id",
+              "invoice_number",
+              "client_id"
+            ]
+          },
+          "kind": "lines",
+          "parentField": "client_id",
+          "titleField": "invoice_number"
+        },
+        {
+          "id": "projects",
+          "order": 2,
+          "hidden": false,
+          "table": "projects",
+          "label": "projects",
+          "labelSingular": "Project",
+          "Identifier": "id",
+          "description": "",
+          "features": {},
+          "displayFields": [
+            {
+              "id": "id",
+              "order": 0,
+              "hidden": false,
+              "name": "id",
+              "label": "Id",
+              "placeholder": "",
+              "help": null,
+              "type": "number",
+              "format": null,
+              "width": null,
+              "align": null,
+              "required": true,
+              "readOnly": true,
+              "options": null,
+              "default": null,
+              "validation": {
+                "min": -2147483648,
+                "max": 2147483647,
+                "maxLength": null,
+                "pattern": null
+              },
+              "constraints": null,
+              "relation": null,
+              "auto": "increment",
+              "unique": false,
+              "uniqueWith": null,
+              "nullable": false
+            },
+            {
+              "id": "project_name",
+              "order": 1,
+              "hidden": false,
+              "name": "project_name",
+              "label": "Project Name",
+              "placeholder": "",
+              "help": null,
+              "type": "text",
+              "format": null,
+              "width": null,
+              "align": null,
+              "required": true,
+              "readOnly": false,
+              "options": null,
+              "default": null,
+              "validation": {
+                "min": null,
+                "max": null,
+                "maxLength": 100,
+                "pattern": null
+              },
+              "constraints": null,
+              "relation": null,
+              "auto": null,
+              "unique": false,
+              "uniqueWith": null,
+              "nullable": false
+            },
+            {
+              "id": "client_id",
+              "order": 2,
+              "hidden": false,
+              "name": "client_id",
+              "label": "Client Id",
+              "placeholder": "",
+              "help": null,
+              "type": "relation",
+              "format": null,
+              "width": null,
+              "align": null,
+              "required": true,
+              "readOnly": false,
+              "options": null,
+              "default": null,
+              "validation": {
+                "min": -2147483648,
+                "max": 2147483647,
+                "maxLength": null,
+                "pattern": null
+              },
+              "constraints": null,
+              "relation": {
+                "datasource": null,
+                "table": "clients",
+                "valueField": "id",
+                "labelFields": [
+                  "client_name"
+                ],
+                "labelTemplate": "{client_name}",
+                "searchable": true,
+                "filter": null,
+                "limit": 5
+              },
+              "auto": null,
+              "unique": false,
+              "uniqueWith": null,
+              "nullable": false
+            }
+          ],
+          "createFields": [
+            {
+              "id": "project_name",
+              "order": 0,
+              "hidden": false,
+              "name": "project_name",
+              "label": "Project Name",
+              "placeholder": "",
+              "help": null,
+              "type": "text",
+              "format": null,
+              "width": null,
+              "align": null,
+              "required": true,
+              "readOnly": false,
+              "options": null,
+              "default": null,
+              "validation": {
+                "min": null,
+                "max": null,
+                "maxLength": 100,
+                "pattern": null
+              },
+              "constraints": null,
+              "relation": null,
+              "auto": null,
+              "unique": false,
+              "uniqueWith": null,
+              "nullable": false
+            },
+            {
+              "id": "client_id",
+              "order": 1,
+              "hidden": false,
+              "name": "client_id",
+              "label": "Client Id",
+              "placeholder": "",
+              "help": null,
+              "type": "relation",
+              "format": null,
+              "width": null,
+              "align": null,
+              "required": true,
+              "readOnly": false,
+              "options": null,
+              "default": null,
+              "validation": {
+                "min": -2147483648,
+                "max": 2147483647,
+                "maxLength": null,
+                "pattern": null
+              },
+              "constraints": null,
+              "relation": {
+                "datasource": null,
+                "table": "clients",
+                "valueField": "id",
+                "labelFields": [
+                  "client_name"
+                ],
+                "labelTemplate": "{client_name}",
+                "searchable": true,
+                "filter": null,
+                "limit": 5
+              },
+              "auto": null,
+              "unique": false,
+              "uniqueWith": null,
+              "nullable": false
+            }
+          ],
+          "editFields": [
+            {
+              "id": "project_name",
+              "order": 0,
+              "hidden": false,
+              "name": "project_name",
+              "label": "Project Name",
+              "placeholder": "",
+              "help": null,
+              "type": "text",
+              "format": null,
+              "width": null,
+              "align": null,
+              "required": true,
+              "readOnly": false,
+              "options": null,
+              "default": null,
+              "validation": {
+                "min": null,
+                "max": null,
+                "maxLength": 100,
+                "pattern": null
+              },
+              "constraints": null,
+              "relation": null,
+              "auto": null,
+              "unique": false,
+              "uniqueWith": null,
+              "nullable": false
+            },
+            {
+              "id": "client_id",
+              "order": 1,
+              "hidden": false,
+              "name": "client_id",
+              "label": "Client Id",
+              "placeholder": "",
+              "help": null,
+              "type": "relation",
+              "format": null,
+              "width": null,
+              "align": null,
+              "required": true,
+              "readOnly": false,
+              "options": null,
+              "default": null,
+              "validation": {
+                "min": -2147483648,
+                "max": 2147483647,
+                "maxLength": null,
+                "pattern": null
+              },
+              "constraints": null,
+              "relation": {
+                "datasource": null,
+                "table": "clients",
+                "valueField": "id",
+                "labelFields": [
+                  "client_name"
+                ],
+                "labelTemplate": "{client_name}",
+                "searchable": true,
+                "filter": null,
+                "limit": 5
+              },
+              "auto": null,
+              "unique": false,
+              "uniqueWith": null,
+              "nullable": false
+            }
+          ],
+          "ui": {
+            "icon": "layout-grid",
+            "color": "amber"
+          },
+          "list": {
+            "pageSize": 20,
+            "defaultSort": {
+              "field": "id",
+              "direction": "asc"
+            },
+            "searchFields": [
+              "id",
+              "project_name",
+              "client_id"
+            ],
+            "filterFields": [
+              "id",
+              "project_name",
+              "client_id"
+            ]
+          },
+          "kind": "lines",
+          "parentField": "client_id",
+          "titleField": "project_name"
+        },
+        {
+          "id": "tasks",
+          "order": 3,
+          "hidden": false,
+          "table": "tasks",
+          "label": "tasks",
+          "labelSingular": "Task",
+          "Identifier": "id",
+          "description": "",
+          "features": {},
+          "displayFields": [
+            {
+              "id": "id",
+              "order": 0,
+              "hidden": false,
+              "name": "id",
+              "label": "Id",
+              "placeholder": "",
+              "help": null,
+              "type": "number",
+              "format": null,
+              "width": null,
+              "align": null,
+              "required": true,
+              "readOnly": true,
+              "options": null,
+              "default": null,
+              "validation": {
+                "min": -2147483648,
+                "max": 2147483647,
+                "maxLength": null,
+                "pattern": null
+              },
+              "constraints": null,
+              "relation": null,
+              "auto": "increment",
+              "unique": false,
+              "uniqueWith": null,
+              "nullable": false
+            },
+            {
+              "id": "task_name",
+              "order": 1,
+              "hidden": false,
+              "name": "task_name",
+              "label": "Task Name",
+              "placeholder": "",
+              "help": null,
+              "type": "text",
+              "format": null,
+              "width": null,
+              "align": null,
+              "required": true,
+              "readOnly": false,
+              "options": null,
+              "default": null,
+              "validation": {
+                "min": null,
+                "max": null,
+                "maxLength": 100,
+                "pattern": null
+              },
+              "constraints": null,
+              "relation": null,
+              "auto": null,
+              "unique": false,
+              "uniqueWith": null,
+              "nullable": false
+            },
+            {
+              "id": "project_id",
+              "order": 2,
+              "hidden": false,
+              "name": "project_id",
+              "label": "Project Id",
+              "placeholder": "",
+              "help": null,
+              "type": "relation",
+              "format": null,
+              "width": null,
+              "align": null,
+              "required": true,
+              "readOnly": false,
+              "options": null,
+              "default": null,
+              "validation": {
+                "min": -2147483648,
+                "max": 2147483647,
+                "maxLength": null,
+                "pattern": null
+              },
+              "constraints": null,
+              "relation": {
+                "datasource": null,
+                "table": "projects",
+                "valueField": "id",
+                "labelFields": [
+                  "project_name"
+                ],
+                "labelTemplate": "{project_name}",
+                "searchable": true,
+                "filter": null,
+                "limit": 5
+              },
+              "auto": null,
+              "unique": false,
+              "uniqueWith": null,
+              "nullable": false
+            }
+          ],
+          "createFields": [
+            {
+              "id": "task_name",
+              "order": 0,
+              "hidden": false,
+              "name": "task_name",
+              "label": "Task Name",
+              "placeholder": "",
+              "help": null,
+              "type": "text",
+              "format": null,
+              "width": null,
+              "align": null,
+              "required": true,
+              "readOnly": false,
+              "options": null,
+              "default": null,
+              "validation": {
+                "min": null,
+                "max": null,
+                "maxLength": 100,
+                "pattern": null
+              },
+              "constraints": null,
+              "relation": null,
+              "auto": null,
+              "unique": false,
+              "uniqueWith": null,
+              "nullable": false
+            },
+            {
+              "id": "project_id",
+              "order": 1,
+              "hidden": false,
+              "name": "project_id",
+              "label": "Project Id",
+              "placeholder": "",
+              "help": null,
+              "type": "relation",
+              "format": null,
+              "width": null,
+              "align": null,
+              "required": true,
+              "readOnly": false,
+              "options": null,
+              "default": null,
+              "validation": {
+                "min": -2147483648,
+                "max": 2147483647,
+                "maxLength": null,
+                "pattern": null
+              },
+              "constraints": null,
+              "relation": {
+                "datasource": null,
+                "table": "projects",
+                "valueField": "id",
+                "labelFields": [
+                  "project_name"
+                ],
+                "labelTemplate": "{project_name}",
+                "searchable": true,
+                "filter": null,
+                "limit": 5
+              },
+              "auto": null,
+              "unique": false,
+              "uniqueWith": null,
+              "nullable": false
+            }
+          ],
+          "editFields": [
+            {
+              "id": "task_name",
+              "order": 0,
+              "hidden": false,
+              "name": "task_name",
+              "label": "Task Name",
+              "placeholder": "",
+              "help": null,
+              "type": "text",
+              "format": null,
+              "width": null,
+              "align": null,
+              "required": true,
+              "readOnly": false,
+              "options": null,
+              "default": null,
+              "validation": {
+                "min": null,
+                "max": null,
+                "maxLength": 100,
+                "pattern": null
+              },
+              "constraints": null,
+              "relation": null,
+              "auto": null,
+              "unique": false,
+              "uniqueWith": null,
+              "nullable": false
+            },
+            {
+              "id": "project_id",
+              "order": 1,
+              "hidden": false,
+              "name": "project_id",
+              "label": "Project Id",
+              "placeholder": "",
+              "help": null,
+              "type": "relation",
+              "format": null,
+              "width": null,
+              "align": null,
+              "required": true,
+              "readOnly": false,
+              "options": null,
+              "default": null,
+              "validation": {
+                "min": -2147483648,
+                "max": 2147483647,
+                "maxLength": null,
+                "pattern": null
+              },
+              "constraints": null,
+              "relation": {
+                "datasource": null,
+                "table": "projects",
+                "valueField": "id",
+                "labelFields": [
+                  "project_name"
+                ],
+                "labelTemplate": "{project_name}",
+                "searchable": true,
+                "filter": null,
+                "limit": 5
+              },
+              "auto": null,
+              "unique": false,
+              "uniqueWith": null,
+              "nullable": false
+            }
+          ],
+          "ui": {
+            "icon": "layout-grid",
+            "color": "purple"
+          },
+          "list": {
+            "pageSize": 20,
+            "defaultSort": {
+              "field": "id",
+              "direction": "asc"
+            },
+            "searchFields": [
+              "id",
+              "task_name",
+              "project_id"
+            ],
+            "filterFields": [
+              "id",
+              "task_name",
+              "project_id"
+            ]
+          },
+          "kind": "lines",
+          "parentField": "project_id",
+          "titleField": "task_name"
+        },
+        {
+          "id": "task_notes",
+          "order": 4,
+          "hidden": false,
+          "table": "task_notes",
+          "label": "task_notes",
+          "labelSingular": "Note",
+          "Identifier": "id",
+          "description": "",
+          "features": {},
+          "displayFields": [
+            {
+              "id": "id",
+              "order": 0,
+              "hidden": false,
+              "name": "id",
+              "label": "Id",
+              "placeholder": "",
+              "help": null,
+              "type": "number",
+              "format": null,
+              "width": null,
+              "align": null,
+              "required": true,
+              "readOnly": true,
+              "options": null,
+              "default": null,
+              "validation": {
+                "min": -2147483648,
+                "max": 2147483647,
+                "maxLength": null,
+                "pattern": null
+              },
+              "constraints": null,
+              "relation": null,
+              "auto": "increment",
+              "unique": false,
+              "uniqueWith": null,
+              "nullable": false
+            },
+            {
+              "id": "note_title",
+              "order": 1,
+              "hidden": false,
+              "name": "note_title",
+              "label": "Note Title",
+              "placeholder": "",
+              "help": null,
+              "type": "text",
+              "format": null,
+              "width": null,
+              "align": null,
+              "required": true,
+              "readOnly": false,
+              "options": null,
+              "default": null,
+              "validation": {
+                "min": null,
+                "max": null,
+                "maxLength": 100,
+                "pattern": null
+              },
+              "constraints": null,
+              "relation": null,
+              "auto": null,
+              "unique": false,
+              "uniqueWith": null,
+              "nullable": false
+            },
+            {
+              "id": "task_id",
+              "order": 2,
+              "hidden": false,
+              "name": "task_id",
+              "label": "Task Id",
+              "placeholder": "",
+              "help": null,
+              "type": "relation",
+              "format": null,
+              "width": null,
+              "align": null,
+              "required": true,
+              "readOnly": false,
+              "options": null,
+              "default": null,
+              "validation": {
+                "min": -2147483648,
+                "max": 2147483647,
+                "maxLength": null,
+                "pattern": null
+              },
+              "constraints": null,
+              "relation": {
+                "datasource": null,
+                "table": "tasks",
+                "valueField": "id",
+                "labelFields": [
+                  "task_name"
+                ],
+                "labelTemplate": "{task_name}",
+                "searchable": true,
+                "filter": null,
+                "limit": 5
+              },
+              "auto": null,
+              "unique": false,
+              "uniqueWith": null,
+              "nullable": false
+            }
+          ],
+          "createFields": [
+            {
+              "id": "note_title",
+              "order": 0,
+              "hidden": false,
+              "name": "note_title",
+              "label": "Note Title",
+              "placeholder": "",
+              "help": null,
+              "type": "text",
+              "format": null,
+              "width": null,
+              "align": null,
+              "required": true,
+              "readOnly": false,
+              "options": null,
+              "default": null,
+              "validation": {
+                "min": null,
+                "max": null,
+                "maxLength": 100,
+                "pattern": null
+              },
+              "constraints": null,
+              "relation": null,
+              "auto": null,
+              "unique": false,
+              "uniqueWith": null,
+              "nullable": false
+            },
+            {
+              "id": "task_id",
+              "order": 1,
+              "hidden": false,
+              "name": "task_id",
+              "label": "Task Id",
+              "placeholder": "",
+              "help": null,
+              "type": "relation",
+              "format": null,
+              "width": null,
+              "align": null,
+              "required": true,
+              "readOnly": false,
+              "options": null,
+              "default": null,
+              "validation": {
+                "min": -2147483648,
+                "max": 2147483647,
+                "maxLength": null,
+                "pattern": null
+              },
+              "constraints": null,
+              "relation": {
+                "datasource": null,
+                "table": "tasks",
+                "valueField": "id",
+                "labelFields": [
+                  "task_name"
+                ],
+                "labelTemplate": "{task_name}",
+                "searchable": true,
+                "filter": null,
+                "limit": 5
+              },
+              "auto": null,
+              "unique": false,
+              "uniqueWith": null,
+              "nullable": false
+            }
+          ],
+          "editFields": [
+            {
+              "id": "note_title",
+              "order": 0,
+              "hidden": false,
+              "name": "note_title",
+              "label": "Note Title",
+              "placeholder": "",
+              "help": null,
+              "type": "text",
+              "format": null,
+              "width": null,
+              "align": null,
+              "required": true,
+              "readOnly": false,
+              "options": null,
+              "default": null,
+              "validation": {
+                "min": null,
+                "max": null,
+                "maxLength": 100,
+                "pattern": null
+              },
+              "constraints": null,
+              "relation": null,
+              "auto": null,
+              "unique": false,
+              "uniqueWith": null,
+              "nullable": false
+            },
+            {
+              "id": "task_id",
+              "order": 1,
+              "hidden": false,
+              "name": "task_id",
+              "label": "Task Id",
+              "placeholder": "",
+              "help": null,
+              "type": "relation",
+              "format": null,
+              "width": null,
+              "align": null,
+              "required": true,
+              "readOnly": false,
+              "options": null,
+              "default": null,
+              "validation": {
+                "min": -2147483648,
+                "max": 2147483647,
+                "maxLength": null,
+                "pattern": null
+              },
+              "constraints": null,
+              "relation": {
+                "datasource": null,
+                "table": "tasks",
+                "valueField": "id",
+                "labelFields": [
+                  "task_name"
+                ],
+                "labelTemplate": "{task_name}",
+                "searchable": true,
+                "filter": null,
+                "limit": 5
+              },
+              "auto": null,
+              "unique": false,
+              "uniqueWith": null,
+              "nullable": false
+            }
+          ],
+          "ui": {
+            "icon": "layout-grid",
+            "color": "teal"
+          },
+          "list": {
+            "pageSize": 20,
+            "defaultSort": {
+              "field": "id",
+              "direction": "asc"
+            },
+            "searchFields": [
+              "id",
+              "note_title",
+              "task_id"
+            ],
+            "filterFields": [
+              "id",
+              "note_title",
+              "task_id"
+            ]
+          },
+          "kind": "lines",
+          "parentField": "task_id",
+          "titleField": "note_title"
+        },
+        {
+          "id": "time_entries",
+          "order": 5,
+          "hidden": false,
+          "table": "time_entries",
+          "label": "time_entries",
+          "labelSingular": "Entrie",
+          "Identifier": "id",
+          "description": "",
+          "features": {},
+          "displayFields": [
+            {
+              "id": "id",
+              "order": 0,
+              "hidden": false,
+              "name": "id",
+              "label": "Id",
+              "placeholder": "",
+              "help": null,
+              "type": "number",
+              "format": null,
+              "width": null,
+              "align": null,
+              "required": true,
+              "readOnly": true,
+              "options": null,
+              "default": null,
+              "validation": {
+                "min": -2147483648,
+                "max": 2147483647,
+                "maxLength": null,
+                "pattern": null
+              },
+              "constraints": null,
+              "relation": null,
+              "auto": "increment",
+              "unique": false,
+              "uniqueWith": null,
+              "nullable": false
+            },
+            {
+              "id": "entry_name",
+              "order": 1,
+              "hidden": false,
+              "name": "entry_name",
+              "label": "Entry Name",
+              "placeholder": "",
+              "help": null,
+              "type": "text",
+              "format": null,
+              "width": null,
+              "align": null,
+              "required": true,
+              "readOnly": false,
+              "options": null,
+              "default": null,
+              "validation": {
+                "min": null,
+                "max": null,
+                "maxLength": 100,
+                "pattern": null
+              },
+              "constraints": null,
+              "relation": null,
+              "auto": null,
+              "unique": false,
+              "uniqueWith": null,
+              "nullable": false
+            },
+            {
+              "id": "hours",
+              "order": 2,
+              "hidden": false,
+              "name": "hours",
+              "label": "Hours",
+              "placeholder": "",
+              "help": null,
+              "type": "number",
+              "format": {
+                "decimals": 2,
+                "currencyField": null,
+                "unit": null,
+                "dateStyle": null
+              },
+              "width": null,
+              "align": null,
+              "required": true,
+              "readOnly": false,
+              "options": null,
+              "default": "1.00",
+              "validation": {
+                "min": -999.99,
+                "max": 999.99,
+                "maxLength": null,
+                "pattern": null
+              },
+              "constraints": null,
+              "relation": null,
+              "auto": null,
+              "unique": false,
+              "uniqueWith": null,
+              "nullable": false
+            },
+            {
+              "id": "task_id",
+              "order": 3,
+              "hidden": false,
+              "name": "task_id",
+              "label": "Task Id",
+              "placeholder": "",
+              "help": null,
+              "type": "relation",
+              "format": null,
+              "width": null,
+              "align": null,
+              "required": false,
+              "readOnly": false,
+              "options": null,
+              "default": null,
+              "validation": {
+                "min": -2147483648,
+                "max": 2147483647,
+                "maxLength": null,
+                "pattern": null
+              },
+              "constraints": null,
+              "relation": {
+                "datasource": null,
+                "table": "tasks",
+                "valueField": "id",
+                "labelFields": [
+                  "task_name"
+                ],
+                "labelTemplate": "{task_name}",
+                "searchable": true,
+                "filter": null,
+                "limit": 5
+              },
+              "auto": null,
+              "unique": false,
+              "uniqueWith": null,
+              "nullable": true
+            }
+          ],
+          "createFields": [
+            {
+              "id": "entry_name",
+              "order": 0,
+              "hidden": false,
+              "name": "entry_name",
+              "label": "Entry Name",
+              "placeholder": "",
+              "help": null,
+              "type": "text",
+              "format": null,
+              "width": null,
+              "align": null,
+              "required": true,
+              "readOnly": false,
+              "options": null,
+              "default": null,
+              "validation": {
+                "min": null,
+                "max": null,
+                "maxLength": 100,
+                "pattern": null
+              },
+              "constraints": null,
+              "relation": null,
+              "auto": null,
+              "unique": false,
+              "uniqueWith": null,
+              "nullable": false
+            },
+            {
+              "id": "hours",
+              "order": 1,
+              "hidden": false,
+              "name": "hours",
+              "label": "Hours",
+              "placeholder": "",
+              "help": null,
+              "type": "number",
+              "format": {
+                "decimals": 2,
+                "currencyField": null,
+                "unit": null,
+                "dateStyle": null
+              },
+              "width": null,
+              "align": null,
+              "required": true,
+              "readOnly": false,
+              "options": null,
+              "default": "1.00",
+              "validation": {
+                "min": -999.99,
+                "max": 999.99,
+                "maxLength": null,
+                "pattern": null
+              },
+              "constraints": null,
+              "relation": null,
+              "auto": null,
+              "unique": false,
+              "uniqueWith": null,
+              "nullable": false
+            },
+            {
+              "id": "task_id",
+              "order": 2,
+              "hidden": false,
+              "name": "task_id",
+              "label": "Task Id",
+              "placeholder": "",
+              "help": null,
+              "type": "relation",
+              "format": null,
+              "width": null,
+              "align": null,
+              "required": false,
+              "readOnly": false,
+              "options": null,
+              "default": null,
+              "validation": {
+                "min": -2147483648,
+                "max": 2147483647,
+                "maxLength": null,
+                "pattern": null
+              },
+              "constraints": null,
+              "relation": {
+                "datasource": null,
+                "table": "tasks",
+                "valueField": "id",
+                "labelFields": [
+                  "task_name"
+                ],
+                "labelTemplate": "{task_name}",
+                "searchable": true,
+                "filter": null,
+                "limit": 5
+              },
+              "auto": null,
+              "unique": false,
+              "uniqueWith": null,
+              "nullable": true
+            }
+          ],
+          "editFields": [
+            {
+              "id": "entry_name",
+              "order": 0,
+              "hidden": false,
+              "name": "entry_name",
+              "label": "Entry Name",
+              "placeholder": "",
+              "help": null,
+              "type": "text",
+              "format": null,
+              "width": null,
+              "align": null,
+              "required": true,
+              "readOnly": false,
+              "options": null,
+              "default": null,
+              "validation": {
+                "min": null,
+                "max": null,
+                "maxLength": 100,
+                "pattern": null
+              },
+              "constraints": null,
+              "relation": null,
+              "auto": null,
+              "unique": false,
+              "uniqueWith": null,
+              "nullable": false
+            },
+            {
+              "id": "hours",
+              "order": 1,
+              "hidden": false,
+              "name": "hours",
+              "label": "Hours",
+              "placeholder": "",
+              "help": null,
+              "type": "number",
+              "format": {
+                "decimals": 2,
+                "currencyField": null,
+                "unit": null,
+                "dateStyle": null
+              },
+              "width": null,
+              "align": null,
+              "required": true,
+              "readOnly": false,
+              "options": null,
+              "default": "1.00",
+              "validation": {
+                "min": -999.99,
+                "max": 999.99,
+                "maxLength": null,
+                "pattern": null
+              },
+              "constraints": null,
+              "relation": null,
+              "auto": null,
+              "unique": false,
+              "uniqueWith": null,
+              "nullable": false
+            },
+            {
+              "id": "task_id",
+              "order": 2,
+              "hidden": false,
+              "name": "task_id",
+              "label": "Task Id",
+              "placeholder": "",
+              "help": null,
+              "type": "relation",
+              "format": null,
+              "width": null,
+              "align": null,
+              "required": false,
+              "readOnly": false,
+              "options": null,
+              "default": null,
+              "validation": {
+                "min": -2147483648,
+                "max": 2147483647,
+                "maxLength": null,
+                "pattern": null
+              },
+              "constraints": null,
+              "relation": {
+                "datasource": null,
+                "table": "tasks",
+                "valueField": "id",
+                "labelFields": [
+                  "task_name"
+                ],
+                "labelTemplate": "{task_name}",
+                "searchable": true,
+                "filter": null,
+                "limit": 5
+              },
+              "auto": null,
+              "unique": false,
+              "uniqueWith": null,
+              "nullable": true
+            }
+          ],
+          "ui": {
+            "icon": "layout-grid",
+            "color": "orange"
+          },
+          "list": {
+            "pageSize": 20,
+            "defaultSort": {
+              "field": "id",
+              "direction": "asc"
+            },
+            "searchFields": [
+              "id",
+              "entry_name",
+              "hours",
+              "task_id"
+            ],
+            "filterFields": [
+              "id",
+              "entry_name",
+              "hours",
+              "task_id"
+            ]
+          },
+          "kind": "lines",
+          "parentField": "task_id",
+          "titleField": "entry_name"
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "blocks": [
+      {
+        "id": "summary-count-clients",
+        "type": "count",
+        "entity": "clients",
+        "label": "Total clients",
+        "icon": "layout-grid",
+        "color": "blue",
+        "order": 0,
+        "hidden": false
+      },
+      {
+        "id": "summary-breakdown-clients-id",
+        "type": "breakdown",
+        "entity": "clients",
+        "field": "id",
+        "label": "clients by id",
+        "icon": "layout-grid",
+        "color": "green",
+        "order": 1,
+        "hidden": false
+      },
+      {
+        "id": "summary-count-invoices",
+        "type": "count",
+        "entity": "invoices",
+        "label": "Total invoices",
+        "icon": "layout-grid",
+        "color": "amber",
+        "order": 2,
+        "hidden": false
+      },
+      {
+        "id": "summary-breakdown-invoices-id",
+        "type": "breakdown",
+        "entity": "invoices",
+        "field": "id",
+        "label": "invoices by id",
+        "icon": "layout-grid",
+        "color": "purple",
+        "order": 3,
+        "hidden": false
+      },
+      {
+        "id": "summary-count-projects",
+        "type": "count",
+        "entity": "projects",
+        "label": "Total projects",
+        "icon": "layout-grid",
+        "color": "teal",
+        "order": 4,
+        "hidden": false
+      },
+      {
+        "id": "summary-breakdown-projects-id",
+        "type": "breakdown",
+        "entity": "projects",
+        "field": "id",
+        "label": "projects by id",
+        "icon": "layout-grid",
+        "color": "orange",
+        "order": 5,
+        "hidden": false
+      },
+      {
+        "id": "summary-count-task-notes",
+        "type": "count",
+        "entity": "task_notes",
+        "label": "Total task_notes",
+        "icon": "layout-grid",
+        "color": "indigo",
+        "order": 6,
+        "hidden": false
+      },
+      {
+        "id": "summary-breakdown-task-notes-id",
+        "type": "breakdown",
+        "entity": "task_notes",
+        "field": "id",
+        "label": "task_notes by id",
+        "icon": "layout-grid",
+        "color": "pink",
+        "order": 7,
+        "hidden": false
+      },
+      {
+        "id": "summary-count-tasks",
+        "type": "count",
+        "entity": "tasks",
+        "label": "Total tasks",
+        "icon": "layout-grid",
+        "color": "red",
+        "order": 8,
+        "hidden": false
+      },
+      {
+        "id": "summary-breakdown-tasks-id",
+        "type": "breakdown",
+        "entity": "tasks",
+        "field": "id",
+        "label": "tasks by id",
+        "icon": "layout-grid",
+        "color": "blue",
+        "order": 9,
+        "hidden": false
+      },
+      {
+        "id": "summary-count-time-entries",
+        "type": "count",
+        "entity": "time_entries",
+        "label": "Total time_entries",
+        "icon": "layout-grid",
+        "color": "green",
+        "order": 10,
+        "hidden": false
+      },
+      {
+        "id": "summary-breakdown-time-entries-id",
+        "type": "breakdown",
+        "entity": "time_entries",
+        "field": "id",
+        "label": "time_entries by id",
+        "icon": "layout-grid",
+        "color": "amber",
+        "order": 11,
+        "hidden": false
+      }
+    ]
+  },
+  "board": [],
+  "calendar": []
+}
